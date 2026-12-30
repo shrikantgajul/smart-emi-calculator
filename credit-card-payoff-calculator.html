@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ==========================================
+     BASIC META
+========================================== -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible"
+      content="IE=edge">
+
+<!-- ==========================================
+     SEO
+========================================== -->
+
+<title>Credit Card Payoff Calculator | Simp Money</title>
+
+<meta name="description"
+      content="Free Credit Card Payoff Calculator to estimate how long it may take to pay off credit card debt, total interest paid and the effect of different monthly payments.">
+
+<meta name="keywords"
+      content="Credit Card Payoff Calculator, Credit Card Debt Calculator, Credit Card Interest Calculator, Credit Card Repayment Calculator, Debt Payoff Calculator">
+
+<meta name="robots"
+      content="index,follow">
+
+<meta name="author"
+      content="Simp Money">
+
+<link rel="canonical"
+      href="https://YOURDOMAIN.com/credit-card-payoff-calculator.html">
+
+<!-- ==========================================
+     OPEN GRAPH
+========================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:site_name"
+      content="Simp Money">
+
+<meta property="og:title"
+      content="Credit Card Payoff Calculator | Simp Money">
+
+<meta property="og:description"
+      content="Estimate your credit card payoff time, total interest and repayment cost based on your balance, APR and monthly payment.">
+
+<meta property="og:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<meta property="og:url"
+      content="https://YOURDOMAIN.com/credit-card-payoff-calculator.html">
+
+<!-- ==========================================
+     TWITTER
+========================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="Credit Card Payoff Calculator | Simp Money">
+
+<meta name="twitter:description"
+      content="Calculate estimated credit card payoff time and interest online for free.">
+
+<meta name="twitter:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<!-- ==========================================
+     FAVICON
+========================================== -->
+
+<link rel="icon"
+      type="image/x-icon"
+      href="favicon.ico">
+
+<!-- ==========================================
+     CSS
+========================================== -->
+
+<link rel="stylesheet"
+      href="css/style.css">
+
+<!-- ==========================================
+     BASIC SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Credit Card Payoff Calculator",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Web",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/credit-card-payoff-calculator.html",
+  "description":"Free calculator for estimating credit card payoff time, interest and repayment costs."
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- ==========================================
+     ACCESSIBILITY
+========================================== -->
+
+<a href="#main-content"
+   class="skip-link">
+
+Skip to main content
+
+</a>
+
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header class="site-header">
+
+<div class="container nav-container">
+
+<a href="index.html" class="logo" aria-label="Simp Money home">
+            <img src="images/logo-transparent.png" alt="Simp Money — Simple Money. Smarter Decisions." class="logo-image" width="184" height="50">
+        </a>
+
+<button id="menuToggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation">
+
+☰
+
+</button>
+
+<nav class="main-nav">
+
+<a href="index.html">
+Home
+</a>
+
+<a href="calculators.html">
+All Calculators
+</a>
+
+<a href="blog.html">
+Blog
+</a>
+
+<a href="about.html">
+About
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+</nav>
+
+
+<div class="header-tools">
+    <select id="currencySelector" aria-label="Currency">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="CAD">🇨🇦 CAD</option>
+        <option value="AUD">🇦🇺 AUD</option>
+        <option value="NZD">🇳🇿 NZD</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="CNY">🇨🇳 CNY</option>
+        <option value="HKD">🇭🇰 HKD</option>
+        <option value="SGD">🇸🇬 SGD</option>
+        <option value="AED">🇦🇪 AED</option>
+        <option value="SAR">🇸🇦 SAR</option>
+        <option value="ZAR">🇿🇦 ZAR</option>
+        <option value="CHF">🇨🇭 CHF</option>
+        <option value="SEK">🇸🇪 SEK</option>
+        <option value="NOK">🇳🇴 NOK</option>
+        <option value="DKK">🇩🇰 DKK</option>
+        <option value="PLN">🇵🇱 PLN</option>
+        <option value="CZK">🇨🇿 CZK</option>
+        <option value="TRY">🇹🇷 TRY</option>
+        <option value="BRL">🇧🇷 BRL</option>
+        <option value="MXN">🇲🇽 MXN</option>
+        <option value="ARS">🇦🇷 ARS</option>
+        <option value="CLP">🇨🇱 CLP</option>
+        <option value="COP">🇨🇴 COP</option>
+        <option value="PEN">🇵🇪 PEN</option>
+        <option value="UYU">🇺🇾 UYU</option>
+        <option value="QAR">🇶🇦 QAR</option>
+        <option value="KWD">🇰🇼 KWD</option>
+        <option value="BHD">🇧🇭 BHD</option>
+        <option value="OMR">🇴🇲 OMR</option>
+        <option value="JOD">🇯🇴 JOD</option>
+        <option value="EGP">🇪🇬 EGP</option>
+        <option value="NGN">🇳🇬 NGN</option>
+        <option value="KES">🇰🇪 KES</option>
+        <option value="GHS">🇬🇭 GHS</option>
+        <option value="MAD">🇲🇦 MAD</option>
+        <option value="THB">🇹🇭 THB</option>
+        <option value="MYR">🇲🇾 MYR</option>
+        <option value="IDR">🇮🇩 IDR</option>
+        <option value="PHP">🇵🇭 PHP</option>
+        <option value="KRW">🇰🇷 KRW</option>
+        <option value="VND">🇻🇳 VND</option>
+        <option value="TWD">🇹🇼 TWD</option>
+        <option value="PKR">🇵🇰 PKR</option>
+        <option value="BDT">🇧🇩 BDT</option>
+        <option value="LKR">🇱🇰 LKR</option>
+    </select>
+    <select id="languageSelector" aria-label="Language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="zh-TW">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="th">ไทย</option>
+        <option value="pl">Polski</option>
+        <option value="uk">Українська</option>
+        <option value="ro">Română</option>
+        <option value="sv">Svenska</option>
+        <option value="da">Dansk</option>
+        <option value="no">Norsk</option>
+        <option value="fi">Suomi</option>
+        <option value="cs">Čeština</option>
+        <option value="el">Ελληνικά</option>
+        <option value="he">עברית</option>
+        <option value="fa">فارسی</option>
+        <option value="ur">اردو</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="fil">Filipino</option>
+    </select>
+</div>
+
+
+</div>
+
+</header>
+
+<!-- ==========================================
+     BREADCRUMB
+========================================== -->
+
+<nav class="breadcrumb"
+     aria-label="Breadcrumb">
+
+<div class="container">
+
+<ol>
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li aria-current="page">
+
+Credit Card Payoff Calculator
+
+</li>
+
+</ol>
+
+</div>
+
+</nav>
+
+<!-- ==========================================
+     MAIN
+========================================== -->
+
+<main id="main-content">
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div class="hero-content">
+
+<span class="badge">
+
+⭐ Credit Card Debt Calculator
+
+</span>
+
+<h1>
+
+Credit Card Payoff Calculator
+
+</h1>
+
+<p class="tagline">
+
+Estimate how long it may take to become debt-free.
+
+</p>
+
+<p>
+
+Enter your credit card balance, annual percentage rate and planned monthly payment to estimate the number of months needed to repay the balance and the total interest paid.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#calculator"
+   class="btn btn-primary">
+
+Calculate Payoff
+
+</a>
+
+<a href="calculators.html"
+   class="btn btn-outline">
+
+All Calculators
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="images/credit-card-payoff.svg"
+alt="Credit Card Payoff Calculator"
+loading="lazy">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CALCULATOR
+========================================== -->
+
+<section id="calculator"
+         class="calculator-section">
+
+<div class="calculator-card">
+
+<h2>
+
+Credit Card Payoff Calculator
+
+</h2>
+
+<p class="calculator-subtitle">
+
+Estimate your payoff timeline and total interest cost.
+
+</p>
+
+<div class="form-group">
+
+<label for="creditCardBalance">
+
+Credit Card Balance (₹)
+
+</label>
+
+<input
+type="range"
+id="creditCardBalanceRange"
+min="1000"
+max="1000000"
+step="1000"
+value="100000">
+
+<input
+type="number"
+id="creditCardBalance"
+class="form-control"
+value="100000"
+min="1000">
+
+</div>
+
+<div class="form-group">
+
+<label for="apr">
+
+Annual Percentage Rate (APR %)
+
+</label>
+
+<input
+type="range"
+id="aprRange"
+min="1"
+max="60"
+step="0.1"
+value="36">
+
+<input
+type="number"
+id="apr"
+class="form-control"
+value="36"
+min="1"
+step="0.1">
+
+</div>
+
+<div class="form-group">
+
+<label for="monthlyPayment">
+
+Planned Monthly Payment (₹)
+
+</label>
+
+<input
+type="range"
+id="monthlyPaymentRange"
+min="500"
+max="200000"
+step="500"
+value="5000">
+
+<input
+type="number"
+id="monthlyPayment"
+class="form-control"
+value="5000"
+min="1">
+
+</div>
+
+<div class="form-group">
+
+<label for="extraPayment">
+
+Additional Monthly Payment (₹)
+
+</label>
+
+<input
+type="range"
+id="extraPaymentRange"
+min="0"
+max="100000"
+step="500"
+value="0">
+
+<input
+type="number"
+id="extraPayment"
+class="form-control"
+value="0"
+min="0">
+
+</div>
+
+<button
+id="calculateBtn"
+class="calculate-btn">
+
+Calculate Credit Card Payoff
+
+</button>
+
+<!-- ==========================================
+     PAYOFF RESULTS
+========================================== -->
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card highlight">
+
+<h3>Payoff Time</h3>
+
+<div
+id="payoffTime"
+class="result-value">
+
+0 Months
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Interest</h3>
+
+<div
+id="totalInterest"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Payments</h3>
+
+<div
+id="totalPayment"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Monthly Payment</h3>
+
+<div
+id="totalMonthlyPayment"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     PAYOFF SUMMARY
+========================================== -->
+
+<section class="loan-summary">
+
+<div class="container">
+
+<h2>Credit Card Payoff Summary</h2>
+
+<p id="payoffIntro">
+
+This Credit Card Payoff Calculator estimates how long it may take to repay your balance and how much interest you may pay based on your current balance, APR and monthly payment.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     BALANCE PAYOFF CHART
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Credit Card Balance Over Time</h2>
+
+<p>
+
+See how the estimated outstanding balance decreases throughout the repayment period.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="payoffChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     PAYOFF DETAILS
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Payoff Details</h2>
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Starting Balance</h3>
+
+<div
+id="balanceDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>APR</h3>
+
+<div
+id="aprDisplay"
+class="result-value">
+
+0%
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Monthly Payment</h3>
+
+<div
+id="paymentDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Payoff Time</h3>
+
+<div
+id="monthsDisplay"
+class="result-value">
+
+0 Months
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Interest</h3>
+
+<div
+id="interestDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Paid</h3>
+
+<div
+id="totalPaidDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     PAYMENT COMPARISON
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Payment Strategy</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<h3>Base Monthly Payment</h3>
+
+<p id="basePaymentText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Additional Payment</h3>
+
+<p id="extraPaymentText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Total Monthly Payment</h3>
+
+<p id="combinedPaymentText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Estimated Interest</h3>
+
+<p id="strategyInterestText">
+
+₹0
+
+</p>
+
+</div>
+
+</div>
+
+<div
+id="payoffStatus"
+class="eligibility-status">
+
+Enter your details to calculate your estimated payoff plan.
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     EXPORT REPORT
+========================================== -->
+
+<section class="export-section">
+
+<div class="container">
+
+<h2>Export Credit Card Payoff Report</h2>
+
+<div class="button-group">
+
+<button
+id="downloadPdf"
+type="button"
+class="btn">
+
+Download PDF
+
+</button>
+
+<button
+id="downloadCsv"
+type="button"
+class="btn">
+
+Export CSV
+
+</button>
+
+<button
+id="printReport"
+type="button"
+class="btn">
+
+Print Report
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     PAYOFF PLANNING
+========================================== -->
+
+<section class="about-loan">
+
+<div class="container">
+
+<h2>Understanding Credit Card Payoff Costs</h2>
+
+<p>
+
+Credit-card interest can accumulate quickly when balances remain unpaid. Making larger payments can generally reduce the outstanding balance faster and reduce the amount of interest that accrues over time.
+
+</p>
+
+<p>
+
+Paying only a low monthly amount can extend the repayment period substantially, particularly when the APR is high. The exact outcome depends on the balance, interest calculation method, fees and payment terms associated with the card.
+
+</p>
+
+<p>
+
+Use the calculator to compare different payment amounts and understand how increasing your monthly payment could change the estimated payoff timeline.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     HOW CREDIT CARD PAYOFF WORKS
+========================================== -->
+
+<section class="how-to-use">
+
+<div class="container">
+
+<h2>How Credit Card Payoff Is Calculated</h2>
+
+<p>
+
+Credit-card payoff calculations depend on the outstanding balance, interest rate, payment amount and the issuer's method for calculating interest.
+
+</p>
+
+<p>
+
+This calculator uses a simplified monthly-compounding model. It applies the monthly interest rate to the outstanding balance and then subtracts the planned monthly payment.
+
+</p>
+
+<p>
+
+If the monthly payment is too small to cover the interest being added, the balance may not decline. In that situation, increasing the payment or addressing the underlying debt is important.
+
+</p>
+
+<p>
+
+Actual credit-card statements may use daily periodic rates, average daily balances, transaction dates, fees, minimum-payment formulas and other terms. Your card issuer's statement and agreement should be used for an exact account-specific calculation.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     BENEFITS
+========================================== -->
+
+<section class="benefits-section">
+
+<div class="container">
+
+<h2>Why Use Our Credit Card Payoff Calculator?</h2>
+
+<ul id="benefitsList">
+
+<li>✔ Estimate how many months repayment may take.</li>
+
+<li>✔ Estimate total interest under your selected payment plan.</li>
+
+<li>✔ See the effect of additional monthly payments.</li>
+
+<li>✔ Understand how your balance may decline over time.</li>
+
+<li>✔ Compare different repayment strategies.</li>
+
+<li>✔ Plan a more structured approach to credit-card debt.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     PAYOFF STRATEGIES
+========================================== -->
+
+<section class="tips-section">
+
+<div class="container">
+
+<h2>Credit Card Payoff Strategies</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<div class="feature-icon">📈</div>
+
+<h3>Increase Monthly Payments</h3>
+
+<p>
+
+Paying more than the minimum can reduce the outstanding balance faster and may reduce the total interest paid.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">💳</div>
+
+<h3>Limit New Charges</h3>
+
+<p>
+
+Continuing to add new purchases while repaying an existing balance can make it harder to reduce the debt.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">🎯</div>
+
+<h3>Prioritise High-Cost Debt</h3>
+
+<p>
+
+If you have multiple debts, consider whether paying down higher-interest balances first fits your overall repayment strategy.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📊</div>
+
+<h3>Track Your Progress</h3>
+
+<p>
+
+Monitor your balance and payment progress regularly so you can identify whether your repayment plan is working as expected.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+
+<section class="faq">
+
+<div class="container">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>How long will it take to pay off my credit card?</h3>
+
+<p>
+
+The payoff period depends on your balance, APR and monthly payment. This calculator estimates the number of monthly payment cycles required under the assumptions you enter.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>What happens if I only make a small payment?</h3>
+
+<p>
+
+A small payment can result in a longer repayment period and more interest. If the payment does not cover the interest being charged, the balance may not decline.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does paying extra reduce credit-card interest?</h3>
+
+<p>
+
+Generally, paying down the balance sooner can reduce the amount of interest that accrues, assuming other terms remain unchanged.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does this calculator include new purchases?</h3>
+
+<p>
+
+No. It assumes that no additional purchases, fees or other balance changes are added during the repayment period.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does the calculator include credit-card fees?</h3>
+
+<p>
+
+No. The basic calculation focuses on the starting balance, APR and payment amount. Actual account fees can change the repayment outcome.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Can I use this calculator for multiple credit cards?</h3>
+
+<p>
+
+The calculator models one balance at a time. For multiple cards, you can calculate each balance separately or combine balances only when the combined APR and payment assumptions are appropriate for your planning method.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Is the payoff result exact?</h3>
+
+<p>
+
+No. It is an estimate. Your card issuer may calculate interest differently and may apply fees, transactions and payments according to specific account terms.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     RELATED CALCULATORS
+========================================== -->
+
+<section class="related-tools">
+
+<div class="container">
+
+<h2>Related Calculators</h2>
+
+<div class="related-grid">
+
+<a href="debt-to-income-ratio-calculator.html">
+
+Debt-to-Income Ratio Calculator
+
+</a>
+
+<a href="loan-eligibility-calculator.html">
+
+Loan Eligibility Calculator
+
+</a>
+
+<a href="emi-calculator.html">
+
+EMI Calculator
+
+</a>
+
+<a href="personal-loan-calculator.html">
+
+Personal Loan Calculator
+
+</a>
+
+<a href="business-loan-calculator.html">
+
+Business Loan Calculator
+
+</a>
+
+<a href="loan-against-property-calculator.html">
+
+Loan Against Property Calculator
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     DISCLAIMER
+========================================== -->
+
+<section class="disclaimer">
+
+<div class="container">
+
+<h2>Disclaimer</h2>
+
+<p>
+
+This Credit Card Payoff Calculator provides estimates for informational and financial-planning purposes only. Actual credit-card interest may be calculated differently depending on the issuer's terms, daily periodic rate, average daily balance, transaction timing, fees, minimum-payment rules and other account-specific conditions. The calculator does not constitute financial advice or a representation of your actual account balance or payoff amount. Please review your credit-card agreement and statements or contact your card issuer for account-specific information.
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-column">
+
+<h3>Simp Money</h3>
+
+<p>
+
+Simple Money. Smarter Decisions.<br>
+Free financial calculators for loans, investments, taxes and savings.
+
+</p>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="calculators.html">All Calculators</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="about.html">About Us</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Popular Calculators</h3>
+
+<ul>
+
+<li><a href="emi-calculator.html">EMI Calculator</a></li>
+
+<li><a href="loan-eligibility-calculator.html">Loan Eligibility Calculator</a></li>
+
+<li><a href="debt-to-income-ratio-calculator.html">Debt-to-Income Ratio Calculator</a></li>
+
+<li><a href="personal-loan-calculator.html">Personal Loan Calculator</a></li>
+
+<li><a href="home-loan-calculator.html">Home Loan Calculator</a></li>
+
+<li><a href="business-loan-calculator.html">Business Loan Calculator</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Legal</h3>
+
+<ul>
+
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+<li><a href="terms.html">Terms &amp; Conditions</a></li>
+
+<li><a href="disclaimer.html">Disclaimer</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="currentYear"></span> Simp Money. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ==========================================
+     DYNAMIC JSON-LD
+========================================== -->
+
+<script
+id="dynamicSchema"
+type="application/ld+json">
+{}
+</script>
+
+<!-- ==========================================
+     CHART.JS
+========================================== -->
+
+<!-- ==========================================
+     JAVASCRIPT FILES
+========================================== -->
+
+<!-- ==========================================
+     CURRENT YEAR
+========================================== -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/calculator-core.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+const year = document.getElementById("currentYear");
+
+if (year) {
+
+year.textContent = new Date().getFullYear();
+
+}
+
+});
+
+</script>
+
+<!-- ==========================================
+     PAGE SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Credit Card Payoff Calculator",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Web",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/credit-card-payoff-calculator.html",
+  "description":"Free Credit Card Payoff Calculator to estimate payoff time, total interest and repayment costs."
+}
+</script>
+
+</body>
+</html>

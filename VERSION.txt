@@ -1,0 +1,3 @@
+Simp Money verified build
+2026-08-14
+Header + language selector + currency selector + FD calculator fixes.

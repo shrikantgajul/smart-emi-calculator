@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ==========================================
+     BASIC META
+========================================== -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible"
+      content="IE=edge">
+
+<!-- ==========================================
+     SEO
+========================================== -->
+
+<title>FD Calculator | Simp Money</title>
+
+<meta name="description"
+      content="Free Fixed Deposit Calculator to calculate FD maturity amount, interest earned and investment growth instantly.">
+
+<meta name="keywords"
+      content="FD Calculator, Fixed Deposit Calculator, Bank FD Calculator, FD Interest Calculator">
+
+<meta name="robots"
+      content="index,follow">
+
+<meta name="author"
+      content="Simp Money">
+
+<link rel="canonical"
+      href="https://YOURDOMAIN.com/fd-calculator.html">
+
+<!-- ==========================================
+     OPEN GRAPH
+========================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:site_name"
+      content="Simp Money">
+
+<meta property="og:title"
+      content="FD Calculator | Simp Money">
+
+<meta property="og:description"
+      content="Calculate Fixed Deposit maturity amount and interest instantly.">
+
+<meta property="og:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<meta property="og:url"
+      content="https://YOURDOMAIN.com/fd-calculator.html">
+
+<!-- ==========================================
+     TWITTER
+========================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="FD Calculator | Simp Money">
+
+<meta name="twitter:description"
+      content="Free FD Calculator with maturity amount and interest calculation.">
+
+<meta name="twitter:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<!-- ==========================================
+     FAVICON
+========================================== -->
+
+<link rel="icon"
+      type="image/x-icon"
+      href="favicon.ico">
+
+<!-- ==========================================
+     CSS
+========================================== -->
+
+<link rel="stylesheet"
+      href="css/style.css">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"FinancialProduct",
+ "name":"Fixed Deposit Calculator",
+ "provider":{
+   "@type":"Organization",
+   "name":"Simp Money"
+ },
+ "url":"https://YOURDOMAIN.com/fd-calculator.html"
+}
+</script>
+
+</head>
+
+<body>
+
+<a href="#main-content"
+class="skip-link">
+
+Skip to main content
+
+</a>
+
+<header class="site-header">
+
+<div class="container nav-container">
+
+<a href="index.html" class="logo" aria-label="Simp Money home">
+            <img src="images/logo-transparent.png" alt="Simp Money — Simple Money. Smarter Decisions." class="logo-image" width="184" height="50">
+        </a>
+
+<button id="menuToggle"
+class="menu-toggle">
+
+☰
+
+</button>
+
+<nav class="main-nav">
+
+<a href="index.html">Home</a>
+
+<a href="calculators.html">All Calculators</a>
+
+<a href="blog.html">Blog</a>
+
+<a href="about.html">About</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+
+<div class="header-tools">
+    <select id="currencySelector" aria-label="Currency">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="CAD">🇨🇦 CAD</option>
+        <option value="AUD">🇦🇺 AUD</option>
+        <option value="NZD">🇳🇿 NZD</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="CNY">🇨🇳 CNY</option>
+        <option value="HKD">🇭🇰 HKD</option>
+        <option value="SGD">🇸🇬 SGD</option>
+        <option value="AED">🇦🇪 AED</option>
+        <option value="SAR">🇸🇦 SAR</option>
+        <option value="ZAR">🇿🇦 ZAR</option>
+        <option value="CHF">🇨🇭 CHF</option>
+        <option value="SEK">🇸🇪 SEK</option>
+        <option value="NOK">🇳🇴 NOK</option>
+        <option value="DKK">🇩🇰 DKK</option>
+        <option value="PLN">🇵🇱 PLN</option>
+        <option value="CZK">🇨🇿 CZK</option>
+        <option value="TRY">🇹🇷 TRY</option>
+        <option value="BRL">🇧🇷 BRL</option>
+        <option value="MXN">🇲🇽 MXN</option>
+        <option value="ARS">🇦🇷 ARS</option>
+        <option value="CLP">🇨🇱 CLP</option>
+        <option value="COP">🇨🇴 COP</option>
+        <option value="PEN">🇵🇪 PEN</option>
+        <option value="UYU">🇺🇾 UYU</option>
+        <option value="QAR">🇶🇦 QAR</option>
+        <option value="KWD">🇰🇼 KWD</option>
+        <option value="BHD">🇧🇭 BHD</option>
+        <option value="OMR">🇴🇲 OMR</option>
+        <option value="JOD">🇯🇴 JOD</option>
+        <option value="EGP">🇪🇬 EGP</option>
+        <option value="NGN">🇳🇬 NGN</option>
+        <option value="KES">🇰🇪 KES</option>
+        <option value="GHS">🇬🇭 GHS</option>
+        <option value="MAD">🇲🇦 MAD</option>
+        <option value="THB">🇹🇭 THB</option>
+        <option value="MYR">🇲🇾 MYR</option>
+        <option value="IDR">🇮🇩 IDR</option>
+        <option value="PHP">🇵🇭 PHP</option>
+        <option value="KRW">🇰🇷 KRW</option>
+        <option value="VND">🇻🇳 VND</option>
+        <option value="TWD">🇹🇼 TWD</option>
+        <option value="PKR">🇵🇰 PKR</option>
+        <option value="BDT">🇧🇩 BDT</option>
+        <option value="LKR">🇱🇰 LKR</option>
+    </select>
+    <select id="languageSelector" aria-label="Language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="zh-TW">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="th">ไทย</option>
+        <option value="pl">Polski</option>
+        <option value="uk">Українська</option>
+        <option value="ro">Română</option>
+        <option value="sv">Svenska</option>
+        <option value="da">Dansk</option>
+        <option value="no">Norsk</option>
+        <option value="fi">Suomi</option>
+        <option value="cs">Čeština</option>
+        <option value="el">Ελληνικά</option>
+        <option value="he">עברית</option>
+        <option value="fa">فارسی</option>
+        <option value="ur">اردو</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="fil">Filipino</option>
+    </select>
+</div>
+
+
+</div>
+
+</header>
+
+<nav class="breadcrumb"
+aria-label="Breadcrumb">
+
+<div class="container">
+
+<ol>
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li aria-current="page">
+
+FD Calculator
+
+</li>
+
+</ol>
+
+</div>
+
+</nav>
+
+<main id="main-content">
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div class="hero-content">
+
+<span class="badge">
+
+⭐ Trusted FD Calculator
+
+</span>
+
+<h1>Fixed Deposit Calculator</h1>
+
+<p class="tagline">
+
+Know your FD maturity value instantly.
+
+</p>
+
+<p>
+
+Calculate maturity amount, total interest earned and investment growth using our free Fixed Deposit Calculator.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#calculator"
+class="btn btn-primary">
+
+Calculate FD
+
+</a>
+
+<a href="calculators.html"
+class="btn btn-outline">
+
+All Calculators
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="images/fd-calculator.svg"
+alt="FD Calculator"
+loading="lazy">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="calculator"
+class="calculator-section">
+
+<div class="calculator-card">
+
+<h2>FD Calculator</h2>
+
+<p class="calculator-subtitle">
+
+Calculate your Fixed Deposit maturity amount instantly.
+
+</p>
+
+<div class="form-group">
+
+<label for="principal">
+
+Deposit Amount (₹)
+
+</label>
+
+<input
+type="range"
+id="principalRange"
+min="1000"
+max="10000000"
+step="1000"
+value="100000">
+
+<input
+type="number"
+id="principal"
+class="form-control"
+value="100000">
+
+</div>
+
+<div class="form-group">
+
+<label for="interestRate">
+
+Interest Rate (% per annum)
+
+</label>
+
+<input
+type="range"
+id="interestRange"
+min="1"
+max="15"
+step="0.1"
+value="7">
+
+<input
+type="number"
+id="interestRate"
+class="form-control"
+value="7">
+
+</div>
+
+<div class="form-group">
+
+<label for="tenure">
+
+Deposit Tenure (Years)
+
+</label>
+
+<input
+type="range"
+id="tenureRange"
+min="1"
+max="30"
+step="1"
+value="5">
+
+<input
+type="number"
+id="tenure"
+class="form-control"
+value="5">
+
+</div>
+
+<div class="form-group">
+
+<label for="compoundFrequency">
+
+Compounding Frequency
+
+</label>
+
+<select
+id="compoundFrequency"
+class="form-control">
+
+<option value="1">Yearly</option>
+
+<option value="2">Half-Yearly</option>
+
+<option value="4" selected>Quarterly</option>
+
+<option value="12">Monthly</option>
+
+</select>
+
+</div>
+
+<button
+id="calculateBtn"
+class="calculate-btn">
+
+Calculate FD
+
+</button>
+
+<!-- ==========================================
+     RESULTS
+========================================== -->
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Investment Amount</h3>
+
+<div
+id="investmentAmount"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Interest Earned</h3>
+
+<div
+id="interestEarned"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Maturity Amount</h3>
+
+<div
+id="maturityAmount"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Growth</h3>
+
+<div
+id="growthPercent"
+class="result-value">
+
+0%
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FD SUMMARY
+========================================== -->
+
+<section class="loan-summary">
+
+<div class="container">
+
+<h2>Fixed Deposit Summary</h2>
+
+<p id="fdIntro">
+
+This Fixed Deposit Calculator estimates your maturity amount, total interest earned and investment growth based on your deposit amount, interest rate, tenure and compounding frequency.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     INVESTMENT BREAKDOWN
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Investment Breakdown</h2>
+
+<p>
+
+Visualize your original investment and the total interest earned at maturity.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="fdChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     GROWTH CHART
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Investment Growth</h2>
+
+<p>
+
+See how your Fixed Deposit grows over the investment period.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="growthChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     EXPORT OPTIONS
+========================================== -->
+
+<section class="export-section">
+
+<div class="container">
+
+<h2>Export Report</h2>
+
+<div class="button-group">
+
+<button
+id="downloadPdf"
+type="button"
+class="btn">
+
+Download PDF
+
+</button>
+
+<button
+id="downloadCsv"
+type="button"
+class="btn">
+
+Export CSV
+
+</button>
+
+<button
+id="printReport"
+type="button"
+class="btn">
+
+Print Report
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     YEAR-WISE FD TABLE
+========================================== -->
+
+<section class="amortization-section">
+
+<div class="container">
+
+<h2>Year-wise FD Growth</h2>
+
+<p>
+
+View the estimated value of your Fixed Deposit each year.
+
+</p>
+
+<div class="table-responsive">
+
+<table class="amortization-table">
+
+<thead>
+
+<tr>
+
+<th>Year</th>
+
+<th>Opening Balance</th>
+
+<th>Interest Earned</th>
+
+<th>Closing Balance</th>
+
+</tr>
+
+</thead>
+
+<tbody id="fdTableBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FD DETAILS
+========================================== -->
+
+<section class="loan-details">
+
+<div class="container">
+
+<h2>Fixed Deposit Details</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<h3>Deposit Amount</h3>
+
+<p id="depositAmountText">
+
+₹100,000
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Interest Rate</h3>
+
+<p id="interestRateText">
+
+7.0% p.a.
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Investment Period</h3>
+
+<p id="tenureText">
+
+5 Years
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Compounding</h3>
+
+<p id="compoundText">
+
+Quarterly
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     BENEFITS
+========================================== -->
+
+<section class="benefits-section">
+
+<div class="container">
+
+<h2>Why Use Our FD Calculator?</h2>
+
+<ul id="benefitsList">
+
+<li>✔ Instantly calculate FD maturity amount.</li>
+
+<li>✔ Estimate total interest earned.</li>
+
+<li>✔ Supports different compounding frequencies.</li>
+
+<li>✔ Interactive growth charts.</li>
+
+<li>✔ Year-wise maturity table.</li>
+
+<li>✔ Completely free and accurate.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     ABOUT FD
+========================================== -->
+
+<section class="about-loan">
+
+<div class="container">
+
+<h2>About Fixed Deposits</h2>
+
+<p id="fdDescription">
+
+A Fixed Deposit (FD) is a low-risk investment offered by banks and financial institutions where money is invested for a fixed period at a predetermined interest rate. The maturity amount depends on the deposit amount, tenure, interest rate and compounding frequency.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     HOW TO USE
+========================================== -->
+
+<section class="how-to-use">
+
+<div class="container">
+
+<h2>How to Use This FD Calculator</h2>
+
+<ol>
+
+<li>Enter the deposit amount.</li>
+
+<li>Select the annual interest rate.</li>
+
+<li>Choose the investment period.</li>
+
+<li>Select the compounding frequency.</li>
+
+<li>Click <strong>Calculate FD</strong>.</li>
+
+<li>View maturity amount, interest earned and investment growth.</li>
+
+</ol>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+
+<section class="faq">
+
+<div class="container">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>What is a Fixed Deposit?</h3>
+
+<p>
+
+A Fixed Deposit is a savings instrument where you deposit money for a fixed tenure and earn guaranteed interest.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>How is FD maturity calculated?</h3>
+
+<p>
+
+The maturity value depends on the deposit amount, annual interest rate, tenure and compounding frequency.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Is FD interest taxable?</h3>
+
+<p>
+
+Yes. Interest earned on Fixed Deposits may be taxable depending on your country's tax regulations.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Can I withdraw my FD before maturity?</h3>
+
+<p>
+
+Yes, but most banks charge a penalty for premature withdrawal.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     RELATED CALCULATORS
+========================================== -->
+
+<section class="related-tools">
+
+<div class="container">
+
+<h2>Related Calculators</h2>
+
+<div class="related-grid">
+
+<a href="emi-calculator.html">EMI Calculator</a>
+
+<a href="sip-calculator.html">SIP Calculator</a>
+
+<a href="rd-calculator.html">RD Calculator</a>
+
+<a href="compound-interest-calculator.html">Compound Interest Calculator</a>
+
+<a href="retirement-calculator.html">Retirement Calculator</a>
+
+<a href="income-tax-calculator.html">Income Tax Calculator</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     DISCLAIMER
+========================================== -->
+
+<section class="disclaimer">
+
+<div class="container">
+
+<h2>Disclaimer</h2>
+
+<p>
+
+This FD Calculator provides estimated maturity values for informational purposes only. Actual returns may differ depending on bank policies, taxation, compounding method and applicable charges. Please verify investment details with your financial institution before investing.
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<!-- Company -->
+
+<div class="footer-column">
+
+<h3>Simp Money</h3>
+
+<p>
+
+Simple Money. Smarter Decisions.<br>
+Free financial calculators for loans, investments, taxes and savings.
+
+</p>
+
+</div>
+
+<!-- Quick Links -->
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="calculators.html">All Calculators</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="about.html">About Us</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<!-- Popular Calculators -->
+
+<div class="footer-column">
+
+<h3>Popular Calculators</h3>
+
+<ul>
+
+<li><a href="emi-calculator.html">EMI Calculator</a></li>
+
+<li><a href="sip-calculator.html">SIP Calculator</a></li>
+
+<li><a href="rd-calculator.html">RD Calculator</a></li>
+
+<li><a href="gst-calculator.html">GST Calculator</a></li>
+
+<li><a href="income-tax-calculator.html">Income Tax Calculator</a></li>
+
+<li><a href="retirement-calculator.html">Retirement Calculator</a></li>
+
+</ul>
+
+</div>
+
+<!-- Legal -->
+
+<div class="footer-column">
+
+<h3>Legal</h3>
+
+<ul>
+
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+<li><a href="terms.html">Terms &amp; Conditions</a></li>
+
+<li><a href="disclaimer.html">Disclaimer</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="currentYear"></span> Simp Money. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ==========================================
+     DYNAMIC JSON-LD
+========================================== -->
+
+<script
+id="dynamicSchema"
+type="application/ld+json">
+{}
+</script>
+
+<!-- ==========================================
+     LIBRARIES
+========================================== -->
+
+<!-- ==========================================
+     JAVASCRIPT FILES
+========================================== -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/calculator-core.js"></script>
+<script src="js/fd.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+const year = document.getElementById("currentYear");
+
+if (year) {
+
+year.textContent = new Date().getFullYear();
+
+}
+
+});
+</script>
+
+<!-- ==========================================
+     PAGE SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FinancialProduct",
+  "name":"Fixed Deposit Calculator",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/fd-calculator.html",
+  "description":"Free Fixed Deposit Calculator to estimate maturity amount and interest earned."
+}
+</script>
+
+</body>
+</html>

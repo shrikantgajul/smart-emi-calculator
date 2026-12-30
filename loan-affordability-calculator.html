@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ==========================================
+     BASIC META
+========================================== -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible"
+      content="IE=edge">
+
+<!-- ==========================================
+     SEO
+========================================== -->
+
+<title>Loan Eligibility Calculator | Simp Money</title>
+
+<meta name="description"
+      content="Free Loan Eligibility Calculator to estimate your potential loan amount based on income, existing EMIs, interest rate, tenure and repayment capacity.">
+
+<meta name="keywords"
+      content="Loan Eligibility Calculator, Loan Eligibility, Personal Loan Eligibility Calculator, Home Loan Eligibility Calculator, EMI Eligibility Calculator">
+
+<meta name="robots"
+      content="index,follow">
+
+<meta name="author"
+      content="Simp Money">
+
+<link rel="canonical"
+      href="https://YOURDOMAIN.com/loan-affordability-calculator.html">
+
+<!-- ==========================================
+     OPEN GRAPH
+========================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:site_name"
+      content="Simp Money">
+
+<meta property="og:title"
+      content="Loan Eligibility Calculator | Simp Money">
+
+<meta property="og:description"
+      content="Estimate your potential loan eligibility using income, existing obligations, interest rate and tenure.">
+
+<meta property="og:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<meta property="og:url"
+      content="https://YOURDOMAIN.com/loan-affordability-calculator.html">
+
+<!-- ==========================================
+     TWITTER
+========================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="Loan Eligibility Calculator | Simp Money">
+
+<meta name="twitter:description"
+      content="Estimate your potential loan amount and affordable EMI online for free.">
+
+<meta name="twitter:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<!-- ==========================================
+     FAVICON
+========================================== -->
+
+<link rel="icon"
+      type="image/x-icon"
+      href="favicon.ico">
+
+<!-- ==========================================
+     CSS
+========================================== -->
+
+<link rel="stylesheet"
+      href="css/style.css">
+
+<!-- ==========================================
+     BASIC SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FinancialProduct",
+  "name":"Loan Eligibility Calculator",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/loan-affordability-calculator.html",
+  "description":"Free calculator for estimating potential loan eligibility based on income, existing obligations, interest rate and tenure."
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- ==========================================
+     ACCESSIBILITY
+========================================== -->
+
+<a href="#main-content"
+   class="skip-link">
+
+Skip to main content
+
+</a>
+
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header class="site-header">
+
+<div class="container nav-container">
+
+<a href="index.html" class="logo" aria-label="Simp Money home">
+            <img src="images/logo-transparent.png" alt="Simp Money — Simple Money. Smarter Decisions." class="logo-image" width="184" height="50">
+        </a>
+
+<button id="menuToggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation">
+
+☰
+
+</button>
+
+<nav class="main-nav">
+
+<a href="index.html">
+Home
+</a>
+
+<a href="calculators.html">
+All Calculators
+</a>
+
+<a href="blog.html">
+Blog
+</a>
+
+<a href="about.html">
+About
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+</nav>
+
+
+<div class="header-tools">
+    <select id="currencySelector" aria-label="Currency">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="CAD">🇨🇦 CAD</option>
+        <option value="AUD">🇦🇺 AUD</option>
+        <option value="NZD">🇳🇿 NZD</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="CNY">🇨🇳 CNY</option>
+        <option value="HKD">🇭🇰 HKD</option>
+        <option value="SGD">🇸🇬 SGD</option>
+        <option value="AED">🇦🇪 AED</option>
+        <option value="SAR">🇸🇦 SAR</option>
+        <option value="ZAR">🇿🇦 ZAR</option>
+        <option value="CHF">🇨🇭 CHF</option>
+        <option value="SEK">🇸🇪 SEK</option>
+        <option value="NOK">🇳🇴 NOK</option>
+        <option value="DKK">🇩🇰 DKK</option>
+        <option value="PLN">🇵🇱 PLN</option>
+        <option value="CZK">🇨🇿 CZK</option>
+        <option value="TRY">🇹🇷 TRY</option>
+        <option value="BRL">🇧🇷 BRL</option>
+        <option value="MXN">🇲🇽 MXN</option>
+        <option value="ARS">🇦🇷 ARS</option>
+        <option value="CLP">🇨🇱 CLP</option>
+        <option value="COP">🇨🇴 COP</option>
+        <option value="PEN">🇵🇪 PEN</option>
+        <option value="UYU">🇺🇾 UYU</option>
+        <option value="QAR">🇶🇦 QAR</option>
+        <option value="KWD">🇰🇼 KWD</option>
+        <option value="BHD">🇧🇭 BHD</option>
+        <option value="OMR">🇴🇲 OMR</option>
+        <option value="JOD">🇯🇴 JOD</option>
+        <option value="EGP">🇪🇬 EGP</option>
+        <option value="NGN">🇳🇬 NGN</option>
+        <option value="KES">🇰🇪 KES</option>
+        <option value="GHS">🇬🇭 GHS</option>
+        <option value="MAD">🇲🇦 MAD</option>
+        <option value="THB">🇹🇭 THB</option>
+        <option value="MYR">🇲🇾 MYR</option>
+        <option value="IDR">🇮🇩 IDR</option>
+        <option value="PHP">🇵🇭 PHP</option>
+        <option value="KRW">🇰🇷 KRW</option>
+        <option value="VND">🇻🇳 VND</option>
+        <option value="TWD">🇹🇼 TWD</option>
+        <option value="PKR">🇵🇰 PKR</option>
+        <option value="BDT">🇧🇩 BDT</option>
+        <option value="LKR">🇱🇰 LKR</option>
+    </select>
+    <select id="languageSelector" aria-label="Language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="zh-TW">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="th">ไทย</option>
+        <option value="pl">Polski</option>
+        <option value="uk">Українська</option>
+        <option value="ro">Română</option>
+        <option value="sv">Svenska</option>
+        <option value="da">Dansk</option>
+        <option value="no">Norsk</option>
+        <option value="fi">Suomi</option>
+        <option value="cs">Čeština</option>
+        <option value="el">Ελληνικά</option>
+        <option value="he">עברית</option>
+        <option value="fa">فارسی</option>
+        <option value="ur">اردو</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="fil">Filipino</option>
+    </select>
+</div>
+
+
+</div>
+
+</header>
+
+<!-- ==========================================
+     BREADCRUMB
+========================================== -->
+
+<nav class="breadcrumb"
+     aria-label="Breadcrumb">
+
+<div class="container">
+
+<ol>
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li aria-current="page">
+
+Loan Eligibility Calculator
+
+</li>
+
+</ol>
+
+</div>
+
+</nav>
+
+<!-- ==========================================
+     MAIN
+========================================== -->
+
+<main id="main-content">
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div class="hero-content">
+
+<span class="badge">
+
+⭐ Loan Eligibility Calculator
+
+</span>
+
+<h1>
+
+Loan Eligibility Calculator
+
+</h1>
+
+<p class="tagline">
+
+Estimate how much loan you may potentially afford.
+
+</p>
+
+<p>
+
+Enter your monthly income, existing monthly EMIs, interest rate and desired loan tenure to estimate an affordable EMI and a potential loan amount.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#calculator"
+   class="btn btn-primary">
+
+Check Eligibility
+
+</a>
+
+<a href="calculators.html"
+   class="btn btn-outline">
+
+All Calculators
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="images/loan-eligibility.svg"
+alt="Loan Eligibility Calculator"
+loading="lazy">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CALCULATOR
+========================================== -->
+
+<section id="calculator"
+         class="calculator-section">
+
+<div class="calculator-card">
+
+<h2>
+
+Loan Eligibility Calculator
+
+</h2>
+
+<p class="calculator-subtitle">
+
+Estimate your affordable EMI and potential loan amount.
+
+</p>
+
+<div class="form-group">
+
+<label for="monthlyIncome">
+
+Monthly Net Income (₹)
+
+</label>
+
+<input
+type="range"
+id="monthlyIncomeRange"
+min="10000"
+max="1000000"
+step="5000"
+value="100000">
+
+<input
+type="number"
+id="monthlyIncome"
+class="form-control"
+value="100000"
+min="10000">
+
+</div>
+
+<div class="form-group">
+
+<label for="existingEmi">
+
+Existing Monthly EMIs (₹)
+
+</label>
+
+<input
+type="range"
+id="existingEmiRange"
+min="0"
+max="500000"
+step="5000"
+value="10000">
+
+<input
+type="number"
+id="existingEmi"
+class="form-control"
+value="10000"
+min="0">
+
+</div>
+
+<div class="form-group">
+
+<label for="foir">
+
+Maximum EMI-to-Income Ratio (%)
+
+</label>
+
+<input
+type="range"
+id="foirRange"
+min="20"
+max="70"
+step="1"
+value="50">
+
+<input
+type="number"
+id="foir"
+class="form-control"
+value="50"
+min="20"
+max="70"
+step="1">
+
+</div>
+
+<div class="form-group">
+
+<label for="interestRate">
+
+Interest Rate (% p.a.)
+
+</label>
+
+<input
+type="range"
+id="interestRateRange"
+min="1"
+max="30"
+step="0.1"
+value="10">
+
+<input
+type="number"
+id="interestRate"
+class="form-control"
+value="10"
+min="1"
+step="0.1">
+
+</div>
+
+<div class="form-group">
+
+<label for="loanTenure">
+
+Loan Tenure (Years)
+
+</label>
+
+<input
+type="range"
+id="loanTenureRange"
+min="1"
+max="30"
+step="1"
+value="10">
+
+<input
+type="number"
+id="loanTenure"
+class="form-control"
+value="10"
+min="1"
+max="30">
+
+</div>
+
+<button
+id="calculateBtn"
+class="calculate-btn">
+
+Calculate Loan Eligibility
+
+</button>
+
+<!-- ==========================================
+     ELIGIBILITY RESULTS
+========================================== -->
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Maximum Total EMI</h3>
+
+<div
+id="maxTotalEmi"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Existing EMI</h3>
+
+<div
+id="existingEmiResult"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Affordable New EMI</h3>
+
+<div
+id="affordableEmi"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Estimated Loan Eligibility</h3>
+
+<div
+id="eligibleLoanAmount"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     ELIGIBILITY SUMMARY
+========================================== -->
+
+<section class="loan-summary">
+
+<div class="container">
+
+<h2>Loan Eligibility Summary</h2>
+
+<p id="eligibilityIntro">
+
+This Loan Eligibility Calculator estimates a potential loan amount from your income, existing monthly obligations, selected EMI-to-income ratio, interest rate and repayment tenure.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     INCOME VS EMI CHART
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Income &amp; EMI Affordability</h2>
+
+<p>
+
+Compare your monthly income, existing EMI obligations and estimated affordable new EMI.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="eligibilityChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     ELIGIBILITY DETAILS
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Eligibility Details</h2>
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Monthly Income</h3>
+
+<div
+id="monthlyIncomeDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Existing EMIs</h3>
+
+<div
+id="existingEmiDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>EMI-to-Income Ratio</h3>
+
+<div
+id="foirDisplay"
+class="result-value">
+
+0%
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Estimated Eligibility</h3>
+
+<div
+id="loanEligibilityDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     ELIGIBILITY ANALYSIS
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Repayment Capacity</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<h3>Maximum Total EMI</h3>
+
+<p id="maximumEmiText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Existing EMI Burden</h3>
+
+<p id="existingEmiText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Affordable New EMI</h3>
+
+<p id="affordableEmiText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Estimated Loan Amount</h3>
+
+<p id="eligibleLoanText">
+
+₹0
+
+</p>
+
+</div>
+
+</div>
+
+<div
+id="eligibilityStatus"
+class="eligibility-status">
+
+Enter your details to calculate your estimated eligibility.
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     EXPORT REPORT
+========================================== -->
+
+<section class="export-section">
+
+<div class="container">
+
+<h2>Export Eligibility Report</h2>
+
+<div class="button-group">
+
+<button
+id="downloadPdf"
+type="button"
+class="btn">
+
+Download PDF
+
+</button>
+
+<button
+id="downloadCsv"
+type="button"
+class="btn">
+
+Export CSV
+
+</button>
+
+<button
+id="printReport"
+type="button"
+class="btn">
+
+Print Report
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FACTORS AFFECTING ELIGIBILITY
+========================================== -->
+
+<section class="about-loan">
+
+<div class="container">
+
+<h2>Factors That Can Affect Loan Eligibility</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<div class="feature-icon">💵</div>
+
+<h3>Income</h3>
+
+<p>
+
+Higher stable income can generally support a higher potential repayment capacity, subject to lender policies and existing obligations.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📋</div>
+
+<h3>Existing Obligations</h3>
+
+<p>
+
+Existing EMIs and other recurring debt obligations can reduce the amount of income available for a new loan.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📈</div>
+
+<h3>Interest Rate</h3>
+
+<p>
+
+For the same affordable EMI, a higher interest rate generally results in a lower potential loan amount.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📅</div>
+
+<h3>Loan Tenure</h3>
+
+<p>
+
+A longer tenure can increase potential borrowing capacity, although it may increase the total interest cost.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     HOW LOAN ELIGIBILITY WORKS
+========================================== -->
+
+<section class="how-to-use">
+
+<div class="container">
+
+<h2>How Loan Eligibility Is Estimated</h2>
+
+<p>
+
+Loan eligibility is generally influenced by the borrower's income, existing financial obligations, credit profile, requested loan terms and the lender's underwriting policies.
+
+</p>
+
+<p>
+
+This calculator uses a simplified EMI-to-income approach. First, it estimates the maximum total EMI that may fit within the selected percentage of monthly income. Existing EMIs are then deducted to determine the estimated amount available for a new loan.
+
+</p>
+
+<p>
+
+The calculator converts that affordable EMI into an estimated loan amount using the selected interest rate and tenure.
+
+</p>
+
+<p>
+
+This approach is useful for planning, but it does not reproduce every lender's eligibility model.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     BENEFITS
+========================================== -->
+
+<section class="benefits-section">
+
+<div class="container">
+
+<h2>Why Use Our Loan Eligibility Calculator?</h2>
+
+<ul id="benefitsList">
+
+<li>✔ Estimate a potential affordable loan amount.</li>
+
+<li>✔ Account for your existing monthly EMIs.</li>
+
+<li>✔ Adjust your assumed EMI-to-income ratio.</li>
+
+<li>✔ Compare different interest rates and loan tenures.</li>
+
+<li>✔ Understand your estimated repayment capacity.</li>
+
+<li>✔ Use the result for preliminary financial planning.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     PLANNING TIPS
+========================================== -->
+
+<section class="tips-section">
+
+<div class="container">
+
+<h2>Loan Eligibility Planning Tips</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<div class="feature-icon">📊</div>
+
+<h3>Review Your Monthly Budget</h3>
+
+<p>
+
+Consider essential expenses, savings and existing financial commitments before deciding how much additional EMI you can comfortably afford.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">💳</div>
+
+<h3>Manage Existing Debt</h3>
+
+<p>
+
+Reducing unnecessary debt obligations can improve the amount of monthly income available for a potential new loan.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📈</div>
+
+<h3>Compare Interest Rates</h3>
+
+<p>
+
+Even small differences in interest rates can materially affect both borrowing capacity and total interest over a long tenure.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📅</div>
+
+<h3>Choose Tenure Carefully</h3>
+
+<p>
+
+A longer tenure may increase potential eligibility but can also increase the total interest paid.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+
+<section class="faq">
+
+<div class="container">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>What is a loan eligibility calculator?</h3>
+
+<p>
+
+A loan eligibility calculator estimates how much borrowing you may potentially support based on inputs such as income, existing EMIs, interest rate and loan tenure.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>What is EMI-to-income ratio?</h3>
+
+<p>
+
+It is a measure of how much of a borrower's income is allocated to loan repayments. Different lenders may use different affordability or debt-service measures.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Do existing EMIs affect loan eligibility?</h3>
+
+<p>
+
+Yes. Existing monthly debt obligations generally reduce the income available for servicing a new loan.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does a longer tenure increase loan eligibility?</h3>
+
+<p>
+
+It can. For a given interest rate and affordable EMI, extending the tenure generally increases the amount that can be borrowed, but it also usually increases total interest cost.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does a high credit score guarantee loan approval?</h3>
+
+<p>
+
+No. Credit history is only one factor. Lenders can also consider income, employment or business stability, existing obligations, age, documentation, collateral and their own credit policies.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Is the eligibility result guaranteed?</h3>
+
+<p>
+
+No. This is an estimate for planning purposes. Actual eligibility and approval depend on the lender's assessment and applicable loan terms.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     RELATED CALCULATORS
+========================================== -->
+
+<section class="related-tools">
+
+<div class="container">
+
+<h2>Related Calculators</h2>
+
+<div class="related-grid">
+
+<a href="emi-calculator.html">
+
+EMI Calculator
+
+</a>
+
+<a href="personal-loan-calculator.html">
+
+Personal Loan Calculator
+
+</a>
+
+<a href="home-loan-calculator.html">
+
+Home Loan Calculator
+
+</a>
+
+<a href="car-loan-calculator.html">
+
+Car Loan Calculator
+
+</a>
+
+<a href="business-loan-calculator.html">
+
+Business Loan Calculator
+
+</a>
+
+<a href="loan-against-property-calculator.html">
+
+Loan Against Property Calculator
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     DISCLAIMER
+========================================== -->
+
+<section class="disclaimer">
+
+<div class="container">
+
+<h2>Disclaimer</h2>
+
+<p>
+
+This Loan Eligibility Calculator provides estimates for informational and financial-planning purposes only. Actual loan eligibility, sanctioned amount, interest rate, fees and approval decisions vary by lender and applicant profile. Lenders may use additional factors, including credit history, income stability, employment or business profile, age, existing obligations, expenses, collateral and internal underwriting policies. The result shown by this calculator is not a guarantee of eligibility, approval or a loan offer. Please verify your eligibility and final loan terms directly with the relevant lender before making financial decisions.
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-column">
+
+<h3>Simp Money</h3>
+
+<p>
+
+Simple Money. Smarter Decisions.<br>
+Free financial calculators for loans, investments, taxes and savings.
+
+</p>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="calculators.html">All Calculators</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="about.html">About Us</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Popular Calculators</h3>
+
+<ul>
+
+<li><a href="emi-calculator.html">EMI Calculator</a></li>
+
+<li><a href="home-loan-calculator.html">Home Loan Calculator</a></li>
+
+<li><a href="personal-loan-calculator.html">Personal Loan Calculator</a></li>
+
+<li><a href="car-loan-calculator.html">Car Loan Calculator</a></li>
+
+<li><a href="business-loan-calculator.html">Business Loan Calculator</a></li>
+
+<li><a href="loan-against-property-calculator.html">Loan Against Property Calculator</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Legal</h3>
+
+<ul>
+
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+<li><a href="terms.html">Terms &amp; Conditions</a></li>
+
+<li><a href="disclaimer.html">Disclaimer</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="currentYear"></span> Simp Money. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ==========================================
+     DYNAMIC JSON-LD
+========================================== -->
+
+<script
+id="dynamicSchema"
+type="application/ld+json">
+{}
+</script>
+
+<!-- ==========================================
+     CHART.JS
+========================================== -->
+
+<!-- ==========================================
+     JAVASCRIPT FILES
+========================================== -->
+
+<!-- ==========================================
+     CURRENT YEAR
+========================================== -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/calculator-core.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+const year = document.getElementById("currentYear");
+
+if (year) {
+
+year.textContent = new Date().getFullYear();
+
+}
+
+});
+
+</script>
+
+<!-- ==========================================
+     PAGE SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FinancialProduct",
+  "name":"Loan Eligibility Calculator",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/loan-affordability-calculator.html",
+  "description":"Free Loan Eligibility Calculator to estimate affordable EMI and potential loan eligibility based on income, existing EMIs, interest rate and tenure."
+}
+</script>
+
+</body>
+</html>

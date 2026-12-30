@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ==========================================
+     BASIC META
+========================================== -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible"
+      content="IE=edge">
+
+<!-- ==========================================
+     SEO
+========================================== -->
+
+<title>SIP Calculator | Simp Money</title>
+
+<meta name="description"
+      content="Free SIP Calculator to estimate your mutual fund investment returns using monthly SIP amount, expected return rate and investment duration.">
+
+<meta name="keywords"
+      content="SIP Calculator, Mutual Fund Calculator, Investment Calculator, SIP Return Calculator">
+
+<meta name="robots"
+      content="index,follow">
+
+<meta name="author"
+      content="Simp Money">
+
+<link rel="canonical"
+      href="https://YOURDOMAIN.com/sip-calculator.html">
+
+<!-- ==========================================
+     OPEN GRAPH
+========================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:site_name"
+      content="Simp Money">
+
+<meta property="og:title"
+      content="SIP Calculator | Simp Money">
+
+<meta property="og:description"
+      content="Calculate future value of your SIP investments instantly.">
+
+<meta property="og:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<meta property="og:url"
+      content="https://YOURDOMAIN.com/sip-calculator.html">
+
+<!-- ==========================================
+     TWITTER
+========================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="SIP Calculator | Simp Money">
+
+<meta name="twitter:description"
+      content="Free SIP Calculator to estimate mutual fund returns.">
+
+<meta name="twitter:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<!-- ==========================================
+     FAVICON
+========================================== -->
+
+<link rel="icon"
+      type="image/x-icon"
+      href="favicon.ico">
+
+<!-- ==========================================
+     CSS
+========================================== -->
+
+<link rel="stylesheet"
+      href="css/style.css">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"FinancialProduct",
+ "name":"SIP Calculator",
+ "provider":{
+   "@type":"Organization",
+   "name":"Simp Money"
+ },
+ "url":"https://YOURDOMAIN.com/sip-calculator.html"
+}
+</script>
+
+</head>
+
+<body>
+
+<a href="#main-content"
+class="skip-link">
+
+Skip to main content
+
+</a>
+
+<header class="site-header">
+
+<div class="container nav-container">
+
+<a href="index.html" class="logo" aria-label="Simp Money home">
+            <img src="images/logo-transparent.png" alt="Simp Money — Simple Money. Smarter Decisions." class="logo-image" width="184" height="50">
+        </a>
+
+<button id="menuToggle"
+class="menu-toggle">
+
+☰
+
+</button>
+
+<nav class="main-nav">
+
+<a href="index.html">Home</a>
+
+<a href="calculators.html">All Calculators</a>
+
+<a href="blog.html">Blog</a>
+
+<a href="about.html">About</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+
+<div class="header-tools">
+    <select id="currencySelector" aria-label="Currency">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="CAD">🇨🇦 CAD</option>
+        <option value="AUD">🇦🇺 AUD</option>
+        <option value="NZD">🇳🇿 NZD</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="CNY">🇨🇳 CNY</option>
+        <option value="HKD">🇭🇰 HKD</option>
+        <option value="SGD">🇸🇬 SGD</option>
+        <option value="AED">🇦🇪 AED</option>
+        <option value="SAR">🇸🇦 SAR</option>
+        <option value="ZAR">🇿🇦 ZAR</option>
+        <option value="CHF">🇨🇭 CHF</option>
+        <option value="SEK">🇸🇪 SEK</option>
+        <option value="NOK">🇳🇴 NOK</option>
+        <option value="DKK">🇩🇰 DKK</option>
+        <option value="PLN">🇵🇱 PLN</option>
+        <option value="CZK">🇨🇿 CZK</option>
+        <option value="TRY">🇹🇷 TRY</option>
+        <option value="BRL">🇧🇷 BRL</option>
+        <option value="MXN">🇲🇽 MXN</option>
+        <option value="ARS">🇦🇷 ARS</option>
+        <option value="CLP">🇨🇱 CLP</option>
+        <option value="COP">🇨🇴 COP</option>
+        <option value="PEN">🇵🇪 PEN</option>
+        <option value="UYU">🇺🇾 UYU</option>
+        <option value="QAR">🇶🇦 QAR</option>
+        <option value="KWD">🇰🇼 KWD</option>
+        <option value="BHD">🇧🇭 BHD</option>
+        <option value="OMR">🇴🇲 OMR</option>
+        <option value="JOD">🇯🇴 JOD</option>
+        <option value="EGP">🇪🇬 EGP</option>
+        <option value="NGN">🇳🇬 NGN</option>
+        <option value="KES">🇰🇪 KES</option>
+        <option value="GHS">🇬🇭 GHS</option>
+        <option value="MAD">🇲🇦 MAD</option>
+        <option value="THB">🇹🇭 THB</option>
+        <option value="MYR">🇲🇾 MYR</option>
+        <option value="IDR">🇮🇩 IDR</option>
+        <option value="PHP">🇵🇭 PHP</option>
+        <option value="KRW">🇰🇷 KRW</option>
+        <option value="VND">🇻🇳 VND</option>
+        <option value="TWD">🇹🇼 TWD</option>
+        <option value="PKR">🇵🇰 PKR</option>
+        <option value="BDT">🇧🇩 BDT</option>
+        <option value="LKR">🇱🇰 LKR</option>
+    </select>
+    <select id="languageSelector" aria-label="Language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="zh-TW">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="th">ไทย</option>
+        <option value="pl">Polski</option>
+        <option value="uk">Українська</option>
+        <option value="ro">Română</option>
+        <option value="sv">Svenska</option>
+        <option value="da">Dansk</option>
+        <option value="no">Norsk</option>
+        <option value="fi">Suomi</option>
+        <option value="cs">Čeština</option>
+        <option value="el">Ελληνικά</option>
+        <option value="he">עברית</option>
+        <option value="fa">فارسی</option>
+        <option value="ur">اردو</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="fil">Filipino</option>
+    </select>
+</div>
+
+
+</div>
+
+</header>
+
+<nav class="breadcrumb"
+aria-label="Breadcrumb">
+
+<div class="container">
+
+<ol>
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li aria-current="page">
+
+SIP Calculator
+
+</li>
+
+</ol>
+
+</div>
+
+</nav>
+
+<main id="main-content">
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div class="hero-content">
+
+<span class="badge">
+
+⭐ Trusted Investment Calculator
+
+</span>
+
+<h1>SIP Calculator</h1>
+
+<p class="tagline">
+
+Plan your wealth with systematic investing.
+
+</p>
+
+<p>
+
+Estimate your mutual fund investment returns based on monthly SIP amount, expected annual return and investment duration.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#calculator"
+class="btn btn-primary">
+
+Calculate SIP
+
+</a>
+
+<a href="calculators.html"
+class="btn btn-outline">
+
+All Calculators
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="images/sip-calculator.svg"
+alt="SIP Calculator"
+loading="lazy">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="calculator"
+class="calculator-section">
+
+<div class="calculator-card">
+
+<h2>SIP Calculator</h2>
+
+<p class="calculator-subtitle">
+
+Estimate your future investment value instantly.
+
+</p>
+
+<div class="form-group">
+
+<label for="monthlyInvestment">
+
+Monthly Investment (₹)
+
+</label>
+
+<input
+type="range"
+id="investmentRange"
+min="500"
+max="100000"
+step="500"
+value="5000">
+
+<input
+type="number"
+id="monthlyInvestment"
+class="form-control"
+value="5000">
+
+</div>
+
+<div class="form-group">
+
+<label for="expectedReturn">
+
+Expected Annual Return (%)
+
+</label>
+
+<input
+type="range"
+id="returnRange"
+min="1"
+max="30"
+step="0.1"
+value="12">
+
+<input
+type="number"
+id="expectedReturn"
+class="form-control"
+value="12">
+
+</div>
+
+<div class="form-group">
+
+<label for="investmentPeriod">
+
+Investment Period (Years)
+
+</label>
+
+<input
+type="range"
+id="periodRange"
+min="1"
+max="40"
+step="1"
+value="20">
+
+<input
+type="number"
+id="investmentPeriod"
+class="form-control"
+value="20">
+
+</div>
+
+<button
+id="calculateBtn"
+class="calculate-btn">
+
+Calculate SIP
+
+</button>
+
+<!-- ==========================================
+     RESULTS
+========================================== -->
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Total Investment</h3>
+
+<div
+id="totalInvestment"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Estimated Returns</h3>
+
+<div
+id="estimatedReturns"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Maturity Value</h3>
+
+<div
+id="maturityValue"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Wealth Gain</h3>
+
+<div
+id="wealthGain"
+class="result-value">
+
+0%
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     INVESTMENT SUMMARY
+========================================== -->
+
+<section class="loan-summary">
+
+<div class="container">
+
+<h2>Investment Summary</h2>
+
+<p id="sipIntro">
+
+This SIP Calculator estimates your total investment, expected returns and maturity value based on your monthly investment, expected annual return and investment duration.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     INVESTMENT BREAKDOWN
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Investment Breakdown</h2>
+
+<p>
+
+See how much of your maturity value comes from your investment and how much comes from returns.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="sipChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     YEARLY GROWTH
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Investment Growth</h2>
+
+<p>
+
+Visualize how your SIP grows over time with compounding.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="growthChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     EXPORT OPTIONS
+========================================== -->
+
+<section class="export-section">
+
+<div class="container">
+
+<h2>Export Report</h2>
+
+<div class="button-group">
+
+<button
+id="downloadPdf"
+type="button"
+class="btn">
+
+Download PDF
+
+</button>
+
+<button
+id="downloadCsv"
+type="button"
+class="btn">
+
+Export CSV
+
+</button>
+
+<button
+id="printReport"
+type="button"
+class="btn">
+
+Print Report
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     YEAR-WISE INVESTMENT TABLE
+========================================== -->
+
+<section class="amortization-section">
+
+<div class="container">
+
+<h2>Year-wise Investment Growth</h2>
+
+<p>
+
+View your SIP investment growth year by year.
+
+</p>
+
+<div class="table-responsive">
+
+<table class="amortization-table">
+
+<thead>
+
+<tr>
+
+<th>Year</th>
+
+<th>Total Investment</th>
+
+<th>Estimated Value</th>
+
+<th>Returns</th>
+
+</tr>
+
+</thead>
+
+<tbody id="sipTableBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     INVESTMENT DETAILS
+========================================== -->
+
+<section class="loan-details">
+
+<div class="container">
+
+<h2>Investment Details</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<h3>Monthly SIP</h3>
+
+<p id="sipAmountText">
+
+₹5,000
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Expected Return</h3>
+
+<p id="returnRateText">
+
+12%
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Investment Period</h3>
+
+<p id="periodText">
+
+20 Years
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     BENEFITS
+========================================== -->
+
+<section class="benefits-section">
+
+<div class="container">
+
+<h2>Why Use Our SIP Calculator?</h2>
+
+<ul id="benefitsList">
+
+<li>✔ Instantly estimate your SIP maturity amount.</li>
+
+<li>✔ Understand the power of compound growth.</li>
+
+<li>✔ Plan long-term financial goals.</li>
+
+<li>✔ Interactive investment charts.</li>
+
+<li>✔ Year-wise investment growth table.</li>
+
+<li>✔ Completely free to use.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     ABOUT SIP
+========================================== -->
+
+<section class="about-loan">
+
+<div class="container">
+
+<h2>About SIP Calculator</h2>
+
+<p id="sipDescription">
+
+A Systematic Investment Plan (SIP) allows you to invest a fixed amount regularly into mutual funds. This SIP Calculator estimates your future wealth by considering your monthly investment, expected annual return, and investment duration.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     HOW TO USE
+========================================== -->
+
+<section class="how-to-use">
+
+<div class="container">
+
+<h2>How to Use This SIP Calculator</h2>
+
+<ol>
+
+<li>Enter your monthly SIP amount.</li>
+
+<li>Enter the expected annual return percentage.</li>
+
+<li>Select your investment period in years.</li>
+
+<li>Click <strong>Calculate SIP</strong>.</li>
+
+<li>View total investment, returns, maturity value, charts and yearly growth.</li>
+
+</ol>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+
+<section class="faq">
+
+<div class="container">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>What is SIP?</h3>
+
+<p>
+
+SIP (Systematic Investment Plan) is a method of investing a fixed amount regularly in mutual funds to build wealth over time.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>How is SIP maturity calculated?</h3>
+
+<p>
+
+The calculator uses the monthly investment amount, expected annual return and investment duration to estimate the maturity value using compound growth.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Can SIP returns be guaranteed?</h3>
+
+<p>
+
+No. Mutual fund returns depend on market performance. The calculator provides estimates based on the expected annual return entered.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Why should I invest through SIP?</h3>
+
+<p>
+
+SIP promotes disciplined investing, rupee-cost averaging and long-term wealth creation.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     RELATED CALCULATORS
+========================================== -->
+
+<section class="related-tools">
+
+<div class="container">
+
+<h2>Related Calculators</h2>
+
+<div class="related-grid">
+
+<a href="emi-calculator.html">EMI Calculator</a>
+
+<a href="fd-calculator.html">FD Calculator</a>
+
+<a href="rd-calculator.html">RD Calculator</a>
+
+<a href="compound-interest-calculator.html">Compound Interest Calculator</a>
+
+<a href="retirement-calculator.html">Retirement Calculator</a>
+
+<a href="income-tax-calculator.html">Income Tax Calculator</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     DISCLAIMER
+========================================== -->
+
+<section class="disclaimer">
+
+<div class="container">
+
+<h2>Disclaimer</h2>
+
+<p>
+
+The SIP Calculator provides estimated investment values based on the information entered. Actual mutual fund returns depend on market conditions and fund performance. Please consult a financial advisor before making investment decisions.
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<!-- Company -->
+
+<div class="footer-column">
+
+<h3>Simp Money</h3>
+
+<p>
+
+Simple Money. Smarter Decisions.<br>
+Free financial calculators for loans, investments, taxes and savings.
+
+</p>
+
+</div>
+
+<!-- Quick Links -->
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="calculators.html">All Calculators</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="about.html">About Us</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<!-- Popular Calculators -->
+
+<div class="footer-column">
+
+<h3>Popular Calculators</h3>
+
+<ul>
+
+<li><a href="emi-calculator.html">EMI Calculator</a></li>
+
+<li><a href="fd-calculator.html">FD Calculator</a></li>
+
+<li><a href="rd-calculator.html">RD Calculator</a></li>
+
+<li><a href="gst-calculator.html">GST Calculator</a></li>
+
+<li><a href="income-tax-calculator.html">Income Tax Calculator</a></li>
+
+<li><a href="retirement-calculator.html">Retirement Calculator</a></li>
+
+</ul>
+
+</div>
+
+<!-- Legal -->
+
+<div class="footer-column">
+
+<h3>Legal</h3>
+
+<ul>
+
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+<li><a href="terms.html">Terms &amp; Conditions</a></li>
+
+<li><a href="disclaimer.html">Disclaimer</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="currentYear"></span> Simp Money. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ==========================================
+     DYNAMIC JSON-LD
+========================================== -->
+
+<script
+id="dynamicSchema"
+type="application/ld+json">
+{}
+</script>
+
+<!-- ==========================================
+     LIBRARIES
+========================================== -->
+
+<!-- ==========================================
+     JAVASCRIPT FILES
+========================================== -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/calculator-core.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+const year = document.getElementById("currentYear");
+
+if (year) {
+
+year.textContent = new Date().getFullYear();
+
+}
+
+});
+</script>
+
+<!-- ==========================================
+     PAGE SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FinancialProduct",
+  "name":"SIP Calculator",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/sip-calculator.html",
+  "description":"Free SIP Calculator to estimate your mutual fund investment returns."
+}
+</script>
+
+</body>
+</html>

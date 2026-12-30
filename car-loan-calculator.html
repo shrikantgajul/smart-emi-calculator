@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ==========================================
+     BASIC META
+========================================== -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible"
+      content="IE=edge">
+
+<!-- ==========================================
+     SEO
+========================================== -->
+
+<title>Car Loan Calculator | Simp Money</title>
+
+<meta name="description"
+      content="Free Car Loan Calculator to calculate your monthly car loan EMI, total interest, total repayment and amortization schedule.">
+
+<meta name="keywords"
+      content="Car Loan Calculator, Car Loan EMI Calculator, Auto Loan Calculator, Vehicle Loan Calculator, Car EMI Calculator">
+
+<meta name="robots"
+      content="index,follow">
+
+<meta name="author"
+      content="Simp Money">
+
+<link rel="canonical"
+      href="https://YOURDOMAIN.com/car-loan-calculator.html">
+
+<!-- ==========================================
+     OPEN GRAPH
+========================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:site_name"
+      content="Simp Money">
+
+<meta property="og:title"
+      content="Car Loan Calculator | Simp Money">
+
+<meta property="og:description"
+      content="Calculate your car loan EMI, total interest and repayment amount instantly.">
+
+<meta property="og:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<meta property="og:url"
+      content="https://YOURDOMAIN.com/car-loan-calculator.html">
+
+<!-- ==========================================
+     TWITTER
+========================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="Car Loan Calculator | Simp Money">
+
+<meta name="twitter:description"
+      content="Calculate car loan EMI and total repayment online for free.">
+
+<meta name="twitter:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<!-- ==========================================
+     FAVICON
+========================================== -->
+
+<link rel="icon"
+      type="image/x-icon"
+      href="favicon.ico">
+
+<!-- ==========================================
+     CSS
+========================================== -->
+
+<link rel="stylesheet"
+      href="css/style.css">
+
+<!-- ==========================================
+     BASIC SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FinancialProduct",
+  "name":"Car Loan Calculator",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/car-loan-calculator.html",
+  "description":"Free Car Loan Calculator to calculate EMI, total interest and total repayment."
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- ==========================================
+     ACCESSIBILITY
+========================================== -->
+
+<a href="#main-content"
+   class="skip-link">
+
+Skip to main content
+
+</a>
+
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header class="site-header">
+
+<div class="container nav-container">
+
+<a href="index.html" class="logo" aria-label="Simp Money home">
+            <img src="images/logo-transparent.png" alt="Simp Money — Simple Money. Smarter Decisions." class="logo-image" width="184" height="50">
+        </a>
+
+<button id="menuToggle"
+        class="menu-toggle">
+
+☰
+
+</button>
+
+<nav class="main-nav">
+
+<a href="index.html">
+Home
+</a>
+
+<a href="calculators.html">
+All Calculators
+</a>
+
+<a href="blog.html">
+Blog
+</a>
+
+<a href="about.html">
+About
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+</nav>
+
+
+<div class="header-tools">
+    <select id="currencySelector" aria-label="Currency">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="CAD">🇨🇦 CAD</option>
+        <option value="AUD">🇦🇺 AUD</option>
+        <option value="NZD">🇳🇿 NZD</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="CNY">🇨🇳 CNY</option>
+        <option value="HKD">🇭🇰 HKD</option>
+        <option value="SGD">🇸🇬 SGD</option>
+        <option value="AED">🇦🇪 AED</option>
+        <option value="SAR">🇸🇦 SAR</option>
+        <option value="ZAR">🇿🇦 ZAR</option>
+        <option value="CHF">🇨🇭 CHF</option>
+        <option value="SEK">🇸🇪 SEK</option>
+        <option value="NOK">🇳🇴 NOK</option>
+        <option value="DKK">🇩🇰 DKK</option>
+        <option value="PLN">🇵🇱 PLN</option>
+        <option value="CZK">🇨🇿 CZK</option>
+        <option value="TRY">🇹🇷 TRY</option>
+        <option value="BRL">🇧🇷 BRL</option>
+        <option value="MXN">🇲🇽 MXN</option>
+        <option value="ARS">🇦🇷 ARS</option>
+        <option value="CLP">🇨🇱 CLP</option>
+        <option value="COP">🇨🇴 COP</option>
+        <option value="PEN">🇵🇪 PEN</option>
+        <option value="UYU">🇺🇾 UYU</option>
+        <option value="QAR">🇶🇦 QAR</option>
+        <option value="KWD">🇰🇼 KWD</option>
+        <option value="BHD">🇧🇭 BHD</option>
+        <option value="OMR">🇴🇲 OMR</option>
+        <option value="JOD">🇯🇴 JOD</option>
+        <option value="EGP">🇪🇬 EGP</option>
+        <option value="NGN">🇳🇬 NGN</option>
+        <option value="KES">🇰🇪 KES</option>
+        <option value="GHS">🇬🇭 GHS</option>
+        <option value="MAD">🇲🇦 MAD</option>
+        <option value="THB">🇹🇭 THB</option>
+        <option value="MYR">🇲🇾 MYR</option>
+        <option value="IDR">🇮🇩 IDR</option>
+        <option value="PHP">🇵🇭 PHP</option>
+        <option value="KRW">🇰🇷 KRW</option>
+        <option value="VND">🇻🇳 VND</option>
+        <option value="TWD">🇹🇼 TWD</option>
+        <option value="PKR">🇵🇰 PKR</option>
+        <option value="BDT">🇧🇩 BDT</option>
+        <option value="LKR">🇱🇰 LKR</option>
+    </select>
+    <select id="languageSelector" aria-label="Language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="zh-TW">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="th">ไทย</option>
+        <option value="pl">Polski</option>
+        <option value="uk">Українська</option>
+        <option value="ro">Română</option>
+        <option value="sv">Svenska</option>
+        <option value="da">Dansk</option>
+        <option value="no">Norsk</option>
+        <option value="fi">Suomi</option>
+        <option value="cs">Čeština</option>
+        <option value="el">Ελληνικά</option>
+        <option value="he">עברית</option>
+        <option value="fa">فارسی</option>
+        <option value="ur">اردو</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="fil">Filipino</option>
+    </select>
+</div>
+
+
+</div>
+
+</header>
+
+<!-- ==========================================
+     BREADCRUMB
+========================================== -->
+
+<nav class="breadcrumb"
+     aria-label="Breadcrumb">
+
+<div class="container">
+
+<ol>
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li aria-current="page">
+
+Car Loan Calculator
+
+</li>
+
+</ol>
+
+</div>
+
+</nav>
+
+<!-- ==========================================
+     MAIN
+========================================== -->
+
+<main id="main-content">
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div class="hero-content">
+
+<span class="badge">
+
+⭐ Car Loan EMI Calculator
+
+</span>
+
+<h1>
+
+Car Loan Calculator
+
+</h1>
+
+<p class="tagline">
+
+Calculate your car loan EMI instantly.
+
+</p>
+
+<p>
+
+Estimate your monthly car loan EMI, total interest payable and overall repayment amount based on your vehicle price, down payment, interest rate and loan tenure.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#calculator"
+   class="btn btn-primary">
+
+Calculate EMI
+
+</a>
+
+<a href="calculators.html"
+   class="btn btn-outline">
+
+All Calculators
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="images/car-loan.svg"
+alt="Car Loan Calculator"
+loading="lazy">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CALCULATOR
+========================================== -->
+
+<section id="calculator"
+         class="calculator-section">
+
+<div class="calculator-card">
+
+<h2>
+
+Car Loan Calculator
+
+</h2>
+
+<p class="calculator-subtitle">
+
+Calculate your monthly car loan payment.
+
+</p>
+
+<div class="form-group">
+
+<label for="carPrice">
+
+Car Price (₹)
+
+</label>
+
+<input
+type="range"
+id="carPriceRange"
+min="100000"
+max="10000000"
+step="25000"
+value="1000000">
+
+<input
+type="number"
+id="carPrice"
+class="form-control"
+value="1000000"
+min="100000">
+
+</div>
+
+<div class="form-group">
+
+<label for="downPayment">
+
+Down Payment (₹)
+
+</label>
+
+<input
+type="range"
+id="downPaymentRange"
+min="0"
+max="5000000"
+step="25000"
+value="200000">
+
+<input
+type="number"
+id="downPayment"
+class="form-control"
+value="200000"
+min="0">
+
+</div>
+
+<div class="form-group">
+
+<label for="interestRate">
+
+Interest Rate (% p.a.)
+
+</label>
+
+<input
+type="range"
+id="interestRateRange"
+min="1"
+max="25"
+step="0.1"
+value="9">
+
+<input
+type="number"
+id="interestRate"
+class="form-control"
+value="9"
+min="1"
+step="0.1">
+
+</div>
+
+<div class="form-group">
+
+<label for="loanTenure">
+
+Loan Tenure (Years)
+
+</label>
+
+<input
+type="range"
+id="loanTenureRange"
+min="1"
+max="10"
+step="1"
+value="5">
+
+<input
+type="number"
+id="loanTenure"
+class="form-control"
+value="5"
+min="1"
+max="10">
+
+</div>
+
+<div class="form-group">
+
+<label for="processingFee">
+
+Processing Fee (%)
+
+</label>
+
+<input
+type="range"
+id="processingFeeRange"
+min="0"
+max="5"
+step="0.1"
+value="1">
+
+<input
+type="number"
+id="processingFee"
+class="form-control"
+value="1"
+min="0"
+step="0.1">
+
+</div>
+
+<button
+id="calculateBtn"
+class="calculate-btn">
+
+Calculate Car Loan EMI
+
+</button>
+
+<!-- ==========================================
+     RESULTS
+========================================== -->
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Loan Amount</h3>
+
+<div
+id="loanAmountResult"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Monthly EMI</h3>
+
+<div
+id="monthlyEmi"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Interest</h3>
+
+<div
+id="totalInterest"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Repayment</h3>
+
+<div
+id="totalPayment"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CAR LOAN SUMMARY
+========================================== -->
+
+<section class="loan-summary">
+
+<div class="container">
+
+<h2>Car Loan Summary</h2>
+
+<p id="carLoanIntro">
+
+This Car Loan Calculator estimates your monthly EMI, total interest and total repayment based on the vehicle price, down payment, interest rate and loan tenure you enter.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     REPAYMENT BREAKDOWN CHART
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Car Loan Repayment Breakdown</h2>
+
+<p>
+
+See how your total repayment is divided between principal and interest.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="carLoanChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CAR LOAN DETAILS
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Car Loan Details</h2>
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Car Price</h3>
+
+<div
+id="carPriceDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Down Payment</h3>
+
+<div
+id="downPaymentDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Loan Amount</h3>
+
+<div
+id="principalDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Monthly EMI</h3>
+
+<div
+id="emiDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     EXPORT REPORT
+========================================== -->
+
+<section class="export-section">
+
+<div class="container">
+
+<h2>Export Car Loan Report</h2>
+
+<div class="button-group">
+
+<button
+id="downloadPdf"
+type="button"
+class="btn">
+
+Download PDF
+
+</button>
+
+<button
+id="downloadCsv"
+type="button"
+class="btn">
+
+Export CSV
+
+</button>
+
+<button
+id="printReport"
+type="button"
+class="btn">
+
+Print Report
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     AMORTIZATION SCHEDULE
+========================================== -->
+
+<section class="amortization-section">
+
+<div class="container">
+
+<h2>Car Loan Amortization Schedule</h2>
+
+<p>
+
+View your estimated principal and interest payments throughout the loan tenure.
+
+</p>
+
+<div class="table-responsive">
+
+<table class="amortization-table">
+
+<thead>
+
+<tr>
+
+<th>Month</th>
+
+<th>Opening Balance</th>
+
+<th>EMI</th>
+
+<th>Principal</th>
+
+<th>Interest</th>
+
+<th>Closing Balance</th>
+
+</tr>
+
+</thead>
+
+<tbody id="amortizationBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CAR LOAN DETAILS
+========================================== -->
+
+<section class="loan-details">
+
+<div class="container">
+
+<h2>Car Loan Details</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<h3>Car Price</h3>
+
+<p id="carPriceText">
+
+₹10,00,000
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Down Payment</h3>
+
+<p id="downPaymentText">
+
+₹2,00,000
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Loan Amount</h3>
+
+<p id="loanAmountText">
+
+₹8,00,000
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Interest Rate</h3>
+
+<p id="interestRateText">
+
+9% p.a.
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Loan Tenure</h3>
+
+<p id="loanTenureText">
+
+5 Years
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Monthly EMI</h3>
+
+<p id="monthlyEmiText">
+
+₹0
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     BENEFITS
+========================================== -->
+
+<section class="benefits-section">
+
+<div class="container">
+
+<h2>Why Use Our Car Loan Calculator?</h2>
+
+<ul id="benefitsList">
+
+<li>✔ Calculate your estimated car loan EMI instantly.</li>
+
+<li>✔ Account for your vehicle down payment.</li>
+
+<li>✔ Estimate total interest payable.</li>
+
+<li>✔ Understand your overall repayment amount.</li>
+
+<li>✔ Compare different loan amounts, rates and tenures.</li>
+
+<li>✔ View a detailed amortization schedule.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     ABOUT CAR LOANS
+========================================== -->
+
+<section class="about-loan">
+
+<div class="container">
+
+<h2>About Car Loans</h2>
+
+<p>
+
+A car loan is a financing facility that can help you purchase a new or used vehicle by spreading the purchase cost across a series of monthly repayments.
+
+</p>
+
+<p>
+
+The amount financed generally depends on factors such as the vehicle price, down payment, lender policies and borrower eligibility. The loan is then repaid through monthly instalments that include principal and interest.
+
+</p>
+
+<p>
+
+The actual cost of purchasing a vehicle may include expenses beyond the loan itself, such as registration, insurance, taxes, maintenance and other applicable charges.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     HOW EMI WORKS
+========================================== -->
+
+<section class="how-to-use">
+
+<div class="container">
+
+<h2>How Car Loan EMI Works</h2>
+
+<p>
+
+Car loan EMI is calculated using the financed loan amount, applicable interest rate and repayment tenure.
+
+</p>
+
+<p>
+
+Your down payment reduces the amount that needs to be financed. A larger down payment can therefore reduce the loan amount and, depending on the loan terms, the overall interest cost.
+
+</p>
+
+<p>
+
+A longer tenure can reduce the monthly EMI but may increase the total interest paid over the life of the loan.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CAR BUYING TIPS
+========================================== -->
+
+<section class="tips-section">
+
+<div class="container">
+
+<h2>Car Loan Planning Tips</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<div class="feature-icon">🚗</div>
+
+<h3>Set a Realistic Budget</h3>
+
+<p>
+
+Consider the EMI together with fuel, insurance, maintenance, parking and other ownership costs.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">💰</div>
+
+<h3>Consider the Down Payment</h3>
+
+<p>
+
+A larger down payment can reduce the amount you need to borrow, but keep enough savings available for emergencies and other expenses.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📉</div>
+
+<h3>Compare Loan Offers</h3>
+
+<p>
+
+Compare interest rates, processing fees, prepayment conditions and other charges before choosing a lender.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📅</div>
+
+<h3>Choose the Right Tenure</h3>
+
+<p>
+
+Choose a tenure that keeps your monthly payment manageable without unnecessarily increasing the total interest cost.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+
+<section class="faq">
+
+<div class="container">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>What is a car loan EMI?</h3>
+
+<p>
+
+A car loan EMI is the regular monthly payment made toward repaying a vehicle loan. It generally includes both principal and interest.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does a larger down payment reduce EMI?</h3>
+
+<p>
+
+Generally, yes. A larger down payment reduces the amount financed, which can reduce the monthly EMI when the interest rate and tenure remain unchanged.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does a longer car loan tenure reduce the EMI?</h3>
+
+<p>
+
+Generally, yes. A longer tenure spreads repayment over more months, which can reduce the monthly EMI but may increase the total interest paid.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>What other costs should I consider when buying a car?</h3>
+
+<p>
+
+In addition to the loan, consider insurance, registration, taxes, fuel, servicing, maintenance and other ownership expenses.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Is the calculator result guaranteed?</h3>
+
+<p>
+
+No. The calculator provides an estimate based on the values entered. Actual loan terms, rates, fees and approval decisions depend on the lender and borrower profile.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     RELATED CALCULATORS
+========================================== -->
+
+<section class="related-tools">
+
+<div class="container">
+
+<h2>Related Calculators</h2>
+
+<div class="related-grid">
+
+<a href="emi-calculator.html">
+
+EMI Calculator
+
+</a>
+
+<a href="home-loan-calculator.html">
+
+Home Loan Calculator
+
+</a>
+
+<a href="personal-loan-calculator.html">
+
+Personal Loan Calculator
+
+</a>
+
+<a href="loan-eligibility-calculator.html">
+
+Loan Eligibility Calculator
+
+</a>
+
+<a href="compound-interest-calculator.html">
+
+Compound Interest Calculator
+
+</a>
+
+<a href="income-tax-calculator.html">
+
+Income Tax Calculator
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     DISCLAIMER
+========================================== -->
+
+<section class="disclaimer">
+
+<div class="container">
+
+<h2>Disclaimer</h2>
+
+<p>
+
+This Car Loan Calculator provides estimates for informational and financial-planning purposes only. Actual car loan interest rates, EMI amounts, processing fees, repayment terms and approval decisions may vary depending on the lender, vehicle, borrower profile and applicable conditions. Please verify the final loan terms directly with the relevant lender before making financial decisions.
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-column">
+
+<h3>Simp Money</h3>
+
+<p>
+
+Simple Money. Smarter Decisions.<br>
+Free financial calculators for loans, investments, taxes and savings.
+
+</p>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="calculators.html">All Calculators</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="about.html">About Us</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Popular Calculators</h3>
+
+<ul>
+
+<li><a href="emi-calculator.html">EMI Calculator</a></li>
+
+<li><a href="home-loan-calculator.html">Home Loan Calculator</a></li>
+
+<li><a href="personal-loan-calculator.html">Personal Loan Calculator</a></li>
+
+<li><a href="loan-eligibility-calculator.html">Loan Eligibility Calculator</a></li>
+
+<li><a href="sip-calculator.html">SIP Calculator</a></li>
+
+<li><a href="fd-calculator.html">FD Calculator</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Legal</h3>
+
+<ul>
+
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+<li><a href="terms.html">Terms &amp; Conditions</a></li>
+
+<li><a href="disclaimer.html">Disclaimer</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="currentYear"></span> Simp Money. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ==========================================
+     DYNAMIC JSON-LD
+========================================== -->
+
+<script
+id="dynamicSchema"
+type="application/ld+json">
+{}
+</script>
+
+<!-- ==========================================
+     CHART.JS
+========================================== -->
+
+<!-- ==========================================
+     JAVASCRIPT FILES
+========================================== -->
+
+<!-- ==========================================
+     CURRENT YEAR
+========================================== -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/calculator-core.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+const year = document.getElementById("currentYear");
+
+if (year) {
+
+year.textContent = new Date().getFullYear();
+
+}
+
+});
+
+</script>
+
+<!-- ==========================================
+     PAGE SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FinancialProduct",
+  "name":"Car Loan Calculator",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/car-loan-calculator.html",
+  "description":"Free Car Loan Calculator to calculate monthly EMI, total interest, total repayment and amortization schedule."
+}
+</script>
+
+</body>
+</html>

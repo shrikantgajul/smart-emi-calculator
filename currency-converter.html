@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ==========================================
+     BASIC META
+========================================== -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<!-- ==========================================
+     SEO
+========================================== -->
+
+<title>Currency Converter | Simp Money</title>
+
+<meta name="description"
+      content="Convert currencies instantly with live exchange rates using Simp Money.">
+
+<meta name="robots"
+      content="index,follow">
+
+<meta name="author"
+      content="Simp Money">
+
+<link rel="canonical"
+      href="https://YOURDOMAIN.com/PAGE-NAME.html">
+
+<!-- ==========================================
+     OPEN GRAPH
+========================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:site_name"
+      content="Simp Money">
+
+<meta property="og:title"
+      content="PAGE TITLE | Simp Money">
+
+<meta property="og:description"
+      content="PAGE DESCRIPTION">
+
+<meta property="og:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<meta property="og:url"
+      content="https://YOURDOMAIN.com/PAGE-NAME.html">
+
+<!-- ==========================================
+     TWITTER
+========================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="PAGE TITLE | Simp Money">
+
+<meta name="twitter:description"
+      content="PAGE DESCRIPTION">
+
+<meta name="twitter:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<!-- ==========================================
+     FAVICON
+========================================== -->
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+
+<!-- ==========================================
+     CSS
+========================================== -->
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+     HEADER
+========================== -->
+
+<a href="#main-content"
+   class="skip-link">
+    Skip to main content
+</a>
+
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header class="site-header">
+
+    <div class="container nav-container">
+
+        <a href="/" class="logo">
+            💰 Simp Money
+        </a>
+
+        <button id="menuToggle" class="menu-toggle">
+    ☰
+</button>
+
+        <nav class="main-nav">
+
+    <a href="index.html">Home</a>
+
+    <a href="calculators.html">All Calculators</a>
+
+    <a href="blog.html">Blog</a>
+
+    <a href="about.html">About</a>
+
+    <a href="contact.html">Contact</a>
+
+</nav>
+
+        <div class="header-tools">
+
+            <select id="currencySelector">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="CAD">🇨🇦 CAD</option>
+        <option value="AUD">🇦🇺 AUD</option>
+        <option value="NZD">🇳🇿 NZD</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="CNY">🇨🇳 CNY</option>
+        <option value="HKD">🇭🇰 HKD</option>
+        <option value="SGD">🇸🇬 SGD</option>
+        <option value="AED">🇦🇪 AED</option>
+        <option value="SAR">🇸🇦 SAR</option>
+        <option value="ZAR">🇿🇦 ZAR</option>
+        <option value="CHF">🇨🇭 CHF</option>
+        <option value="SEK">🇸🇪 SEK</option>
+        <option value="NOK">🇳🇴 NOK</option>
+        <option value="DKK">🇩🇰 DKK</option>
+        <option value="PLN">🇵🇱 PLN</option>
+        <option value="CZK">🇨🇿 CZK</option>
+        <option value="TRY">🇹🇷 TRY</option>
+        <option value="BRL">🇧🇷 BRL</option>
+        <option value="MXN">🇲🇽 MXN</option>
+        <option value="ARS">🇦🇷 ARS</option>
+        <option value="CLP">🇨🇱 CLP</option>
+        <option value="COP">🇨🇴 COP</option>
+        <option value="PEN">🇵🇪 PEN</option>
+        <option value="UYU">🇺🇾 UYU</option>
+        <option value="QAR">🇶🇦 QAR</option>
+        <option value="KWD">🇰🇼 KWD</option>
+        <option value="BHD">🇧🇭 BHD</option>
+        <option value="OMR">🇴🇲 OMR</option>
+        <option value="JOD">🇯🇴 JOD</option>
+        <option value="EGP">🇪🇬 EGP</option>
+        <option value="NGN">🇳🇬 NGN</option>
+        <option value="KES">🇰🇪 KES</option>
+        <option value="GHS">🇬🇭 GHS</option>
+        <option value="MAD">🇲🇦 MAD</option>
+        <option value="THB">🇹🇭 THB</option>
+        <option value="MYR">🇲🇾 MYR</option>
+        <option value="IDR">🇮🇩 IDR</option>
+        <option value="PHP">🇵🇭 PHP</option>
+        <option value="KRW">🇰🇷 KRW</option>
+        <option value="VND">🇻🇳 VND</option>
+        <option value="TWD">🇹🇼 TWD</option>
+        <option value="PKR">🇵🇰 PKR</option>
+        <option value="BDT">🇧🇩 BDT</option>
+        <option value="LKR">🇱🇰 LKR</option>
+    </select>
+
+            <select id="languageSelector">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="zh-TW">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="th">ไทย</option>
+        <option value="pl">Polski</option>
+        <option value="uk">Українська</option>
+        <option value="ro">Română</option>
+        <option value="sv">Svenska</option>
+        <option value="da">Dansk</option>
+        <option value="no">Norsk</option>
+        <option value="fi">Suomi</option>
+        <option value="cs">Čeština</option>
+        <option value="el">Ελληνικά</option>
+        <option value="he">עברית</option>
+        <option value="fa">فارسی</option>
+        <option value="ur">اردو</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="fil">Filipino</option>
+    </select>
+
+        </div>
+
+    </div>
+
+</header>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+        <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">EMI Calculator</li>
+        </ol>
+    </div>
+</nav>
+
+
+
+<!-- ==========================================
+     MAIN
+========================================== -->
+
+<main id="main-content"></main>
+
+<section class="hero" id="hero">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <span class="badge">
+                ⭐ Trusted Financial Calculator
+            </span>
+
+            <h1>
+               Currency Converter
+            </h1>
+
+            <p>
+              <p>
+Convert currencies instantly using exchange rates. Select the currencies and enter the amount to convert.
+</p>
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#calculator" class="btn btn-primary">
+                    Calculate EMI
+                </a>
+
+                <a href="#loanCards" class="btn btn-outline">
+                    Explore Calculators
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <h2>20+</h2>
+                    <span>Calculators</span>
+                </div>
+
+                <div>
+                    <h2>100+</h2>
+                    <span>Countries</span>
+                </div>
+
+                <div>
+                    <h2>24/7</h2>
+                    <span>Free Access</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="images/hero-finance.svg"
+                alt="Financial Planning"
+                loading="lazy"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="calculator" class="calculator-section">
+
+    <!-- ==========================================
+     CALCULATOR CARD
+========================================== -->
+<section class="loan-categories" id="loanCategories">
+
+    <div class="container-fluid">
+
+            <h2>Choose Your Financial Calculator</h2>
+
+            <p>
+                Calculate EMI, compare loans, and plan your finances with our professional calculators.
+            </p>
+
+        </div>
+
+        <div class="loan-grid">
+
+            <a href="?loan=home" class="loan-card">
+                <div class="loan-icon">🏠</div>
+                <h3>Home Loan</h3>
+                <p>EMI Calculator</p>
+            </a>
+
+            <a href="?loan=car" class="loan-card">
+                <div class="loan-icon">🚗</div>
+                <h3>Car Loan</h3>
+                <p>Car EMI Calculator</p>
+            </a>
+
+            <a href="?loan=personal" class="loan-card">
+                <div class="loan-icon">👤</div>
+                <h3>Personal Loan</h3>
+                <p>Personal EMI Calculator.</p>
+            </a>
+
+            <a href="?loan=education" class="loan-card">
+                <div class="loan-icon">🎓</div>
+                <h3>Education Loan</h3>
+                <p>Education EMI Calculator.</p>
+            </a>
+
+            <a href="?loan=business" class="loan-card">
+                <div class="loan-icon">💼</div>
+                <h3>Business Loan</h3>
+                <p>Business EMI Calculator.</p>
+            </a>
+
+            <a href="?loan=bike" class="loan-card">
+                <div class="loan-icon">🏍</div>
+                <h3>Bike Loan</h3>
+                <p>Two-wheelers EMI Calculator.</p>
+            </a>
+
+            <a href="?loan=gold" class="loan-card">
+                <div class="loan-icon">🏆</div>
+                <h3>Gold Loan</h3>
+                <p>Gold EMI Calculator.</p>
+            </a>
+
+            <a href="?loan=mortgage" class="loan-card">
+                <div class="loan-icon">🏢</div>
+                <h3>Mortgage</h3>
+                <p>Mortgage EMI Calculator.</p>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<div class="calculator-card">
+
+    <div class="form-group">
+
+        <label>Amount</label>
+
+        <input
+            type="number"
+            id="amount"
+            class="form-control"
+            placeholder="Enter Amount">
+
+    </div>
+
+    <div class="form-group">
+
+        <label>From</label>
+
+        <select id="fromCurrency" class="form-control">
+
+            <option value="INR">Indian Rupee</option>
+            <option value="USD">US Dollar</option>
+            <option value="EUR">Euro</option>
+            <option value="GBP">British Pound</option>
+
+        </select>
+
+    </div>
+
+    <div class="form-group">
+
+        <label>To</label>
+
+        <select id="toCurrency" class="form-control">
+
+            <option value="USD">US Dollar</option>
+            <option value="INR">Indian Rupee</option>
+            <option value="EUR">Euro</option>
+            <option value="GBP">British Pound</option>
+
+        </select>
+
+    </div>
+
+    <button
+        id="convertCurrency"
+        class="calculate-btn">
+
+        Convert Currency
+
+    </button>
+
+</div>
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Converted Amount</h3>
+
+<div id="convertedAmount" class="result-value">
+
+0
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+    </div>
+
+    <button
+        id="calculateTax"
+        class="calculate-btn">
+
+        Calculate Tax
+
+    </button>
+
+</div>
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Annual Income</h3>
+
+<div id="incomeResult" class="result-value">
+₹0
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Estimated Tax</h3>
+
+<div id="taxResult" class="result-value">
+₹0
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Income After Tax</h3>
+
+<div id="netIncome" class="result-value">
+₹0
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+    </div>
+
+    <button
+        id="calculateGST"
+        class="calculate-btn">
+
+        Calculate GST
+
+    </button>
+
+</div>
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Original Amount</h3>
+
+<div id="gstOriginal" class="result-value">
+₹0
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>GST Amount</h3>
+
+<div id="gstValue" class="result-value">
+₹0
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Amount</h3>
+
+<div id="gstTotal" class="result-value">
+₹0
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ==========================================
+     LOAN SUMMARY
+========================================== -->
+
+<section class="loan-summary">
+
+    <h2>
+        Loan Summary
+    </h2>
+
+    <p id="loanIntro">
+
+        This calculator estimates your monthly EMI, total interest payable and complete repayment amount based on the selected loan amount, interest rate and tenure.
+
+    </p>
+
+</section>
+
+<section class="banks-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Trusted Loan Providers</h2>
+
+            <p>Compare loan offers from leading banks and financial institutions.</p>
+
+        </div>
+
+        <div class="banks-grid">
+
+            <div class="bank-card">SBI</div>
+            <div class="bank-card">HDFC</div>
+            <div class="bank-card">ICICI</div>
+            <div class="bank-card">Axis</div>
+            <div class="bank-card">Kotak</div>
+            <div class="bank-card">PNB</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="rates-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Compare Loan Interest Rates</h2>
+
+            <p>Indicative annual interest rates from leading banks.</p>
+
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="rates-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Bank</th>
+                        <th>Home Loan</th>
+                        <th>Car Loan</th>
+                        <th>Personal Loan</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>SBI</td>
+                        <td>8.35%</td>
+                        <td>8.90%</td>
+                        <td>10.50%</td>
+                    </tr>
+
+                    <tr>
+                        <td>HDFC Bank</td>
+                        <td>8.50%</td>
+                        <td>9.10%</td>
+                        <td>10.75%</td>
+                    </tr>
+
+                    <tr>
+                        <td>ICICI Bank</td>
+                        <td>8.40%</td>
+                        <td>8.95%</td>
+                        <td>10.99%</td>
+                    </tr>
+
+                    <tr>
+                        <td>Axis Bank</td>
+                        <td>8.75%</td>
+                        <td>9.20%</td>
+                        <td>11.20%</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="eligibility-section" id="eligibility">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Loan Eligibility Calculator</h2>
+            <p>Estimate the loan amount you may be eligible for based on your monthly income and existing obligations.</p>
+        </div>
+
+        <div class="eligibility-card">
+
+            <div class="form-group">
+                <label for="monthlyIncome">Monthly Income</label>
+                <input type="number" id="monthlyIncome" class="form-control" placeholder="Enter monthly income">
+            </div>
+
+            <div class="form-group">
+                <label for="existingEmi">Existing Monthly EMI</label>
+                <input type="number" id="existingEmi" class="form-control" placeholder="Enter existing EMI">
+            </div>
+
+            <div class="form-group">
+                <label for="eligibleRate">Interest Rate (%)</label>
+                <input type="number" id="eligibleRate" class="form-control" value="8.5">
+            </div>
+
+            <div class="form-group">
+                <label for="eligibleTenure">Loan Tenure (Years)</label>
+                <input type="number" id="eligibleTenure" class="form-control" value="20">
+            </div>
+
+            <button id="checkEligibility" class="calculate-btn">
+                Check Eligibility
+            </button>
+
+            <div class="eligibility-result">
+                <h3>Estimated Eligible Loan</h3>
+                <h2 id="eligibleLoan">₹0</h2>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     LOAN COMPARISON
+========================================== -->
+
+<section class="comparison-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Compare Two Loans</h2>
+
+            <p>Compare EMI, interest and repayment before choosing a loan.</p>
+
+        </div>
+
+        <div class="comparison-grid">
+
+            <div class="comparison-card">
+
+                <h3>Loan A</h3>
+
+                <input type="number" id="loanAAmount" class="form-control" placeholder="Loan Amount">
+
+                <input type="number" id="loanARate" class="form-control" placeholder="Interest Rate %">
+
+                <input type="number" id="loanATenure" class="form-control" placeholder="Years">
+
+                <div id="loanAResult" class="comparison-result">
+                    EMI: ₹0
+                </div>
+
+            </div>
+
+            <div class="comparison-card">
+
+                <h3>Loan B</h3>
+
+                <input type="number" id="loanBAmount" class="form-control" placeholder="Loan Amount">
+
+                <input type="number" id="loanBRate" class="form-control" placeholder="Interest Rate %">
+
+                <input type="number" id="loanBTenure" class="form-control" placeholder="Years">
+
+                <div id="loanBResult" class="comparison-result">
+                    EMI: ₹0
+                </div>
+
+            </div>
+
+        </div>
+
+        <button id="compareLoans" class="calculate-btn">
+            Compare Loans
+        </button>
+
+    </div>
+
+</section>
+
+<section class="prepayment-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Loan Prepayment Calculator</h2>
+
+            <p>See how making extra payments can reduce your loan term and total interest.</p>
+
+        </div>
+
+        <div class="prepayment-card">
+
+            <div class="form-group">
+                <label>Outstanding Loan Amount</label>
+                <input type="number" id="outstandingLoan" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Interest Rate (%)</label>
+                <input type="number" id="prepaymentRate" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Remaining Years</label>
+                <input type="number" id="remainingYears" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Extra Payment</label>
+                <input type="number" id="extraPayment" class="form-control">
+            </div>
+
+            <button id="calculatePrepayment" class="calculate-btn">
+                Calculate Savings
+            </button>
+
+            <div class="prepayment-result">
+                <h3>Estimated Interest Saved</h3>
+                <h2 id="interestSaved">₹0</h2>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     BALANCE TRANSFER CALCULATOR
+========================================== -->
+
+<section class="balance-transfer-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Balance Transfer Calculator</h2>
+
+            <p>See how much you could save by transferring your loan to another lender.</p>
+
+        </div>
+
+        <div class="balance-card">
+
+            <div class="form-group">
+                <label>Outstanding Loan</label>
+                <input type="number" id="btLoan" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Current Interest Rate (%)</label>
+                <input type="number" id="currentRate" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>New Interest Rate (%)</label>
+                <input type="number" id="newRate" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Remaining Years</label>
+                <input type="number" id="btYears" class="form-control">
+            </div>
+
+            <button id="calculateTransfer" class="calculate-btn">
+                Compare Loan
+            </button>
+
+            <div class="balance-result">
+
+                <h3>Estimated EMI Saving</h3>
+
+                <h2 id="transferSaving">₹0</h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+|                |     Loan A |         Loan B |
+| -------------- | ---------: | -------------: |
+| Loan Amount    | ₹20,00,000 |     ₹20,00,000 |
+| Interest       |       8.5% |           9.2% |
+| EMI            |    ₹17,356 |        ₹18,243 |
+| Total Interest | ₹21,65,000 |     ₹24,50,000 |
+| Savings        |          — | ₹2,85,000 more |
+
+
+<section class="features" id="features">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Why Choose Simp Money?</h2>
+
+            <p>
+                Everything you need to make smarter financial decisions.
+            </p>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">⚡</div>
+
+                <h3>Instant Calculation</h3>
+
+                <p>
+                    Get accurate EMI calculations in less than a second.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📊</div>
+
+                <h3>Interactive Charts</h3>
+
+                <p>
+                    Visualize principal and interest with beautiful charts.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📄</div>
+
+                <h3>Download PDF</h3>
+
+                <p>
+                    Export complete amortization schedules as PDF reports.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">💱</div>
+
+                <h3>Multi Currency</h3>
+
+                <p>
+                    Calculate EMI in INR, USD, EUR, GBP and more.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🌍</div>
+
+                <h3>Multi Language</h3>
+
+                <p>
+                    Use the calculator in multiple languages with one click.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📱</div>
+
+                <h3>Mobile Friendly</h3>
+
+                <p>
+                    Works perfectly on desktop, tablet and smartphones.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="container">
+
+        <div class="stat-grid">
+
+            <div class="stat-box">
+                <h2>1M+</h2>
+                <p>EMI Calculations</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>30+</h2>
+                <p>Financial Calculators</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>100+</h2>
+                <p>Countries Supported</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>24/7</h2>
+                <p>Free Access</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="testimonials">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>What Our Users Say</h2>
+
+            <p>
+                Trusted by students, professionals and business owners.
+            </p>
+
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    This calculator made comparing home loan options incredibly easy.
+                </p>
+
+                <h4>Rahul Sharma</h4>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    The amortization schedule and charts are extremely helpful.
+                </p>
+
+                <h4>Emily Johnson</h4>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    Fast, clean and easy to use. One of the best EMI calculators.
+                </p>
+
+                <h4>David Wilson</h4>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     NEWSLETTER
+============================ -->
+
+<section class="newsletter">
+
+    <div class="container">
+
+        <h2>Stay Updated</h2>
+
+        <p>
+            Get the latest financial calculators, loan tips and investment guides.
+        </p>
+
+        <form class="newsletter-form">
+
+            <input
+                type="email"
+                placeholder="Enter your email"
+            >
+
+            <button type="submit">
+
+                Subscribe
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+     FOOTER
+============================ -->
+
+<button id="backToTop" class="back-to-top">
+
+    ↑
+
+</button>
+
+<div id="google_translate_element" style="display:none;"></div>
+
+<script>
+
+function googleTranslateElementInit(){
+
+new google.translate.TranslateElement({
+
+pageLanguage:'en',
+
+includedLanguages:'en,hi,bn,ta,te,mr,gu,fr,de,es',
+
+layout:google.translate.TranslateElement.InlineLayout.SIMPLE
+
+},
+
+'google_translate_element');
+
+}
+
+</script>
+
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<!-- ==========================================
+     AFFORDABILITY CALCULATOR
+========================================== -->
+
+<section id="affordabilitySection" class="affordability-section">
+
+    <h2>
+        Loan Affordability
+    </h2>
+
+    <p>
+        Estimate how much loan you can comfortably afford based on your income and monthly obligations.
+    </p>
+
+    <div id="affordabilityResult" class="affordability-result">
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     LOAN VISUALIZATION
+========================================== -->
+
+<section class="chart-section">
+
+    <h2>
+        Loan Breakdown
+    </h2>
+
+    <p>
+        Visual representation of the principal amount and total interest payable.
+    </p>
+
+    <div class="chart-container">
+
+        <canvas id="emiChart"></canvas>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     PAYMENT TIMELINE
+========================================== -->
+
+<section class="chart-section">
+
+    <h2>
+        Loan Balance Over Time
+    </h2>
+
+    <p>
+        See how your outstanding loan balance reduces throughout the repayment period.
+    </p>
+
+    <div class="chart-container">
+
+        <canvas id="balanceChart"></canvas>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     EXPORT OPTIONS
+========================================== -->
+
+<section class="export-section">
+
+    <h2>
+        Export Results
+    </h2>
+
+    <div class="button-group">
+
+        <button
+            id="downloadPdf"
+            type="button"
+            class="btn">
+
+            Download PDF
+
+        </button>
+
+        <button
+            id="downloadCsv"
+            type="button"
+            class="btn">
+
+            Export CSV
+
+        </button>
+
+        <button
+            id="printReport"
+            type="button"
+            class="btn">
+
+            Print Report
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     AMORTIZATION SCHEDULE
+========================================== -->
+
+<section class="amortization-section">
+
+    <h2>
+        Amortization Schedule
+    </h2>
+
+    <p>
+        View a detailed month-by-month breakdown of your EMI payments, including principal repayment, interest paid and remaining balance.
+    </p>
+
+    <div class="table-responsive">
+
+        <table class="amortization-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Month</th>
+                    <th>EMI</th>
+                    <th>Principal</th>
+                    <th>Interest</th>
+                    <th>Balance</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="amortizationBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     LOAN DETAILS
+========================================== -->
+
+<section class="loan-details">
+
+    <h2>
+        Loan Details
+    </h2>
+
+    <div class="details-grid">
+
+        <div class="detail-card">
+
+            <h3>
+                Loan Type
+            </h3>
+
+            <p id="loanTypeText">
+                Home Loan
+            </p>
+
+        </div>
+
+        <div class="detail-card">
+
+            <h3>
+                Interest Rate
+            </h3>
+
+            <p id="interestRateText">
+                --
+            </p>
+
+        </div>
+
+        <div class="detail-card">
+
+            <h3>
+                Loan Tenure
+            </h3>
+
+            <p id="loanTenureText">
+                --
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     BENEFITS
+========================================== -->
+
+<section class="benefits-section">
+
+    <h2>
+        Why Use This Calculator?
+    </h2>
+
+    <ul id="benefitsList">
+
+    </ul>
+
+</section>
+
+<!-- ==========================================
+     ABOUT THIS LOAN
+========================================== -->
+
+<section class="about-loan">
+
+    <h2>
+        About This Loan
+    </h2>
+
+    <p id="loanDescription">
+
+        Home loans help individuals finance the purchase, construction or renovation of residential properties. This calculator estimates your monthly EMI, total repayment amount and total interest payable based on your selected loan amount, interest rate and tenure.
+
+    </p>
+
+</section>
+
+<!-- ==========================================
+     HOW TO USE
+========================================== -->
+
+<section class="how-to-use">
+
+    <h2>
+        How to Use This EMI Calculator
+    </h2>
+
+    <ol>
+
+        <li>
+            Enter the loan amount.
+        </li>
+
+        <li>
+            Enter the annual interest rate.
+        </li>
+
+        <li>
+            Select the loan tenure in years.
+        </li>
+
+        <li>
+            The calculator automatically updates your EMI, total interest and repayment amount.
+        </li>
+
+        <li>
+            Scroll down to view the amortization schedule and repayment details.
+        </li>
+
+    </ol>
+
+</section>
+
+<!-- ==========================================
+     FREQUENTLY ASKED QUESTIONS
+========================================== -->
+
+<section class="faq" id="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h3>What is a Currency Converter?</h3>
+<p>A Currency Converter helps you convert one currency into another using the latest available exchange rates.</p>
+</div>
+
+<div class="faq-item">
+<h3>Are exchange rates updated automatically?</h3>
+<p>Exchange rates should be updated regularly, but actual rates may vary between banks and money exchange providers.</p>
+</div>
+
+<div class="faq-item">
+<h3>Can I convert any currency?</h3>
+<p>Yes. The converter supports multiple international currencies, including INR, USD, EUR, GBP, AUD, CAD and more.</p>
+</div>
+
+<div class="faq-item">
+<h3>Are there any conversion fees included?</h3>
+<p>No. The calculator shows exchange-rate conversions only and does not include bank or service charges.</p>
+</div>
+
+<div class="faq-item">
+<h3>Can I use this tool while travelling?</h3>
+<p>Yes. It's useful for estimating prices, budgeting trips and comparing international exchange values.</p>
+</div>
+
+</section>
+
+<!-- ==========================================
+     RELATED CALCULATORS
+========================================== -->
+
+<section class="related-tools">
+
+    <h2>
+        Related EMI Calculators
+    </h2>
+
+    <div class="related-grid">
+
+        <a href="?loan=home">
+            Home Loan EMI Calculator
+        </a>
+
+        <a href="?loan=car">
+            Car Loan EMI Calculator
+        </a>
+
+        <a href="?loan=personal">
+            Personal Loan EMI Calculator
+        </a>
+
+        <a href="?loan=education">
+            Education Loan EMI Calculator
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     DISCLAIMER
+========================================== -->
+
+<section class="disclaimer">
+
+    <h2>
+        Disclaimer
+    </h2>
+
+    <p>
+
+        The calculations provided by this EMI calculator are estimates for informational purposes only. Actual EMI, interest charges, processing fees, taxes and other lender-specific costs may vary. Please verify all loan details with your financial institution before making borrowing decisions.
+
+    </p>
+
+</section>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<div class="footer-grid">
+
+    <!-- Company -->
+
+    <div class="footer-column">
+
+        <h3>Simp Money</h3>
+
+        <p>
+
+            Free online financial calculators for loans,
+            investments, taxes and retirement planning.
+
+        </p>
+
+    </div>
+
+    <!-- Quick Links -->
+
+    <div class="footer-column">
+
+        <h3>Quick Links</h3>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="calculators.html">All Calculators</a></li>
+
+            <li><a href="blog.html">Blog</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </div>
+
+    <!-- Popular Calculators -->
+
+    <div class="footer-column">
+
+        <h3>Popular Calculators</h3>
+
+        <ul>
+
+            <li><a href="index.html">EMI Calculator</a></li>
+
+            <li><a href="sip-calculator.html">SIP Calculator</a></li>
+
+            <li><a href="fd-calculator.html">FD Calculator</a></li>
+
+            <li><a href="gst-calculator.html">GST Calculator</a></li>
+
+            <li><a href="income-tax-calculator.html">Income Tax Calculator</a></li>
+
+            <li><a href="retirement-calculator.html">Retirement Calculator</a></li>
+
+        </ul>
+
+    </div>
+
+    <!-- Legal -->
+
+    <div class="footer-column">
+
+        <h3>Legal</h3>
+
+        <ul>
+
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+            <li><a href="terms.html">Terms & Conditions</a></li>
+
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+
+        </ul>
+
+    </div>
+
+</div>
+            <div class="footer-column">
+
+                <h3>
+                    Loan Calculators
+                </h3>
+
+                <ul>
+
+    <li><a href="?loan=home">Home Loan</a></li>
+
+    <li><a href="?loan=car">Car Loan</a></li>
+
+    <li><a href="?loan=personal">Personal Loan</a></li>
+
+    <li><a href="?loan=education">Education Loan</a></li>
+
+    <li><a href="?loan=business">Business Loan</a></li>
+
+    <li><a href="?loan=bike">Bike Loan</a></li>
+
+    <li><a href="?loan=gold">Gold Loan</a></li>
+
+    <li><a href="?loan=lap">Loan Against Property</a></li>
+
+    <li><a href="sip-calculator.html">SIP Calculator</a></li>
+
+    <li><a href="fd-calculator.html">FD Calculator</a></li>
+
+</ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+                    Tools
+                </h3>
+<ul>
+
+    <li><a href="?loan=home">Home Loan</a></li>
+
+    <li><a href="?loan=car">Car Loan</a></li>
+
+    <li><a href="?loan=personal">Personal Loan</a></li>
+
+    <li><a href="?loan=education">Education Loan</a></li>
+
+    <li><a href="?loan=business">Business Loan</a></li>
+
+    <li><a href="?loan=bike">Bike Loan</a></li>
+
+    <li><a href="?loan=gold">Gold Loan</a></li>
+
+    <li><a href="?loan=lap">Loan Against Property</a></li>
+
+    <li><a href="sip-calculator.html">SIP Calculator</a></li>
+
+    <li><a href="fd-calculator.html">FD Calculator</a></li>
+
+    <li><a href="rd-calculator.html">RD Calculator</a></li>
+
+    <li><a href="compound-interest-calculator.html">Compound Interest Calculator</a></li>
+
+    <li><a href="simple-interest.html">Simple Interest Calculator</a></li>
+
+    <li><a href="gst-calculator.html">GST Calculator</a></li>
+
+    <li><a href="income-tax-calculator.html">Income Tax Calculator</a></li>
+
+    <li><a href="retirement-calculator.html">Retirement Calculator</a></li>
+
+</ul>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+
+            © <span id="currentYear"></span>
+            Simp Money.
+            All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ==========================================
+     DYNAMIC JSON-LD
+========================================== -->
+
+<script
+id="dynamicSchema"
+type="application/ld+json">
+{}
+</script>
+
+<!-- ==========================================
+     JAVASCRIPT FILES
+========================================== -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="js/utils.js"></script>
+<script src="js/loan-config.js"></script>
+<script src="js/emi.js"></script>
+<script src="js/affordability.js"></script>
+<script src="js/amortization.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/eligibility.js"></script>
+<script src="js/comparison.js"></script>
+<script src="js/prepayment.js"></script>
+<script src="js/balance-transfer.js"></script>
+<script src="js/sip.js"></script>
+<script src="js/fd.js"></script> 
+<script src="js/compound-interest.js"></script>
+<script src="js/simple-interest.js"></script>
+<script src="js/gst.js"></script> 
+<script src="js/income-tax.js"></script>
+<script src="js/retirement.js"></script>
+<script src="js/currency.js"></script>
+  
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const year = document.getElementById("currentYear");
+    if (year) {
+        year.textContent = new Date().getFullYear();
+    }
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {
+      "@type":"ListItem",
+      "position":1,
+      "name":"Home",
+      "item":"https://your-domain.com/"
+    },
+    {
+      "@type":"ListItem",
+      "position":2,
+      "name":"EMI Calculator",
+      "item":"https://your-domain.com/"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

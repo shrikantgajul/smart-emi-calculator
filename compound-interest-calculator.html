@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ==========================================
+     BASIC META
+========================================== -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible"
+      content="IE=edge">
+
+<!-- ==========================================
+     SEO
+========================================== -->
+
+<title>Compound Interest Calculator | Simp Money</title>
+
+<meta name="description"
+      content="Free Compound Interest Calculator to calculate compound interest, final amount and investment growth using principal, interest rate, compounding frequency and time.">
+
+<meta name="keywords"
+      content="Compound Interest Calculator, Compound Interest Formula, Investment Calculator, Compound Growth Calculator, Interest Calculator">
+
+<meta name="robots"
+      content="index,follow">
+
+<meta name="author"
+      content="Simp Money">
+
+<link rel="canonical"
+      href="https://YOURDOMAIN.com/compound-interest-calculator.html">
+
+<!-- ==========================================
+     OPEN GRAPH
+========================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:site_name"
+      content="Simp Money">
+
+<meta property="og:title"
+      content="Compound Interest Calculator | Simp Money">
+
+<meta property="og:description"
+      content="Calculate compound interest, final value and investment growth based on principal, rate, compounding frequency and time.">
+
+<meta property="og:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<meta property="og:url"
+      content="https://YOURDOMAIN.com/compound-interest-calculator.html">
+
+<!-- ==========================================
+     TWITTER
+========================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="Compound Interest Calculator | Simp Money">
+
+<meta name="twitter:description"
+      content="Calculate compound interest and final investment value with our free online calculator.">
+
+<meta name="twitter:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<!-- ==========================================
+     FAVICON
+========================================== -->
+
+<link rel="icon"
+      type="image/x-icon"
+      href="favicon.ico">
+
+<!-- ==========================================
+     CSS
+========================================== -->
+
+<link rel="stylesheet"
+      href="css/style.css">
+
+<!-- ==========================================
+     BASIC SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Compound Interest Calculator",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Web",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/compound-interest-calculator.html",
+  "description":"Free calculator for estimating compound interest, final value and investment growth."
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- ==========================================
+     ACCESSIBILITY
+========================================== -->
+
+<a href="#main-content"
+   class="skip-link">
+
+Skip to main content
+
+</a>
+
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header class="site-header">
+
+<div class="container nav-container">
+
+<a href="index.html" class="logo" aria-label="Simp Money home">
+            <img src="images/logo-transparent.png" alt="Simp Money — Simple Money. Smarter Decisions." class="logo-image" width="184" height="50">
+        </a>
+
+<button id="menuToggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation">
+
+☰
+
+</button>
+
+<nav class="main-nav">
+
+<a href="index.html">
+Home
+</a>
+
+<a href="calculators.html">
+All Calculators
+</a>
+
+<a href="blog.html">
+Blog
+</a>
+
+<a href="about.html">
+About
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+</nav>
+
+
+<div class="header-tools">
+    <select id="currencySelector" aria-label="Currency">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="CAD">🇨🇦 CAD</option>
+        <option value="AUD">🇦🇺 AUD</option>
+        <option value="NZD">🇳🇿 NZD</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="CNY">🇨🇳 CNY</option>
+        <option value="HKD">🇭🇰 HKD</option>
+        <option value="SGD">🇸🇬 SGD</option>
+        <option value="AED">🇦🇪 AED</option>
+        <option value="SAR">🇸🇦 SAR</option>
+        <option value="ZAR">🇿🇦 ZAR</option>
+        <option value="CHF">🇨🇭 CHF</option>
+        <option value="SEK">🇸🇪 SEK</option>
+        <option value="NOK">🇳🇴 NOK</option>
+        <option value="DKK">🇩🇰 DKK</option>
+        <option value="PLN">🇵🇱 PLN</option>
+        <option value="CZK">🇨🇿 CZK</option>
+        <option value="TRY">🇹🇷 TRY</option>
+        <option value="BRL">🇧🇷 BRL</option>
+        <option value="MXN">🇲🇽 MXN</option>
+        <option value="ARS">🇦🇷 ARS</option>
+        <option value="CLP">🇨🇱 CLP</option>
+        <option value="COP">🇨🇴 COP</option>
+        <option value="PEN">🇵🇪 PEN</option>
+        <option value="UYU">🇺🇾 UYU</option>
+        <option value="QAR">🇶🇦 QAR</option>
+        <option value="KWD">🇰🇼 KWD</option>
+        <option value="BHD">🇧🇭 BHD</option>
+        <option value="OMR">🇴🇲 OMR</option>
+        <option value="JOD">🇯🇴 JOD</option>
+        <option value="EGP">🇪🇬 EGP</option>
+        <option value="NGN">🇳🇬 NGN</option>
+        <option value="KES">🇰🇪 KES</option>
+        <option value="GHS">🇬🇭 GHS</option>
+        <option value="MAD">🇲🇦 MAD</option>
+        <option value="THB">🇹🇭 THB</option>
+        <option value="MYR">🇲🇾 MYR</option>
+        <option value="IDR">🇮🇩 IDR</option>
+        <option value="PHP">🇵🇭 PHP</option>
+        <option value="KRW">🇰🇷 KRW</option>
+        <option value="VND">🇻🇳 VND</option>
+        <option value="TWD">🇹🇼 TWD</option>
+        <option value="PKR">🇵🇰 PKR</option>
+        <option value="BDT">🇧🇩 BDT</option>
+        <option value="LKR">🇱🇰 LKR</option>
+    </select>
+    <select id="languageSelector" aria-label="Language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="zh-TW">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="th">ไทย</option>
+        <option value="pl">Polski</option>
+        <option value="uk">Українська</option>
+        <option value="ro">Română</option>
+        <option value="sv">Svenska</option>
+        <option value="da">Dansk</option>
+        <option value="no">Norsk</option>
+        <option value="fi">Suomi</option>
+        <option value="cs">Čeština</option>
+        <option value="el">Ελληνικά</option>
+        <option value="he">עברית</option>
+        <option value="fa">فارسی</option>
+        <option value="ur">اردو</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="fil">Filipino</option>
+    </select>
+</div>
+
+
+</div>
+
+</header>
+
+<!-- ==========================================
+     BREADCRUMB
+========================================== -->
+
+<nav class="breadcrumb"
+     aria-label="Breadcrumb">
+
+<div class="container">
+
+<ol>
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li aria-current="page">
+
+Compound Interest Calculator
+
+</li>
+
+</ol>
+
+</div>
+
+</nav>
+
+<!-- ==========================================
+     MAIN
+========================================== -->
+
+<main id="main-content">
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div class="hero-content">
+
+<span class="badge">
+
+⭐ Investment Calculator
+
+</span>
+
+<h1>
+
+Compound Interest Calculator
+
+</h1>
+
+<p class="tagline">
+
+See how your money can grow through the power of compounding.
+
+</p>
+
+<p>
+
+Enter your principal amount, annual interest rate, compounding frequency and investment period to estimate the future value, total interest earned and growth of your money over time.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#calculator"
+   class="btn btn-primary">
+
+Calculate Compound Interest
+
+</a>
+
+<a href="calculators.html"
+   class="btn btn-outline">
+
+All Calculators
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="images/compound-interest.svg"
+alt="Compound Interest Calculator"
+loading="lazy">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CALCULATOR
+========================================== -->
+
+<section id="calculator"
+         class="calculator-section">
+
+<div class="calculator-card">
+
+<h2>
+
+Compound Interest Calculator
+
+</h2>
+
+<p class="calculator-subtitle">
+
+Calculate future value and compound interest from your investment assumptions.
+
+</p>
+
+<div class="form-group">
+
+<label for="principal">
+
+Initial Investment / Principal (₹)
+
+</label>
+
+<input
+type="range"
+id="principalRange"
+min="1000"
+max="10000000"
+step="1000"
+value="100000">
+
+<input
+type="number"
+id="principal"
+class="form-control"
+value="100000"
+min="1">
+
+</div>
+
+<div class="form-group">
+
+<label for="interestRate">
+
+Annual Interest Rate (%)
+
+</label>
+
+<input
+type="range"
+id="interestRateRange"
+min="0.1"
+max="50"
+step="0.1"
+value="10">
+
+<input
+type="number"
+id="interestRate"
+class="form-control"
+value="10"
+min="0"
+step="0.1">
+
+</div>
+
+<div class="form-group">
+
+<label for="timePeriod">
+
+Investment Period (Years)
+
+</label>
+
+<input
+type="range"
+id="timePeriodRange"
+min="1"
+max="50"
+step="1"
+value="10">
+
+<input
+type="number"
+id="timePeriod"
+class="form-control"
+value="10"
+min="0.1">
+
+</div>
+
+<div class="form-group">
+
+<label for="compoundingFrequency">
+
+Compounding Frequency
+
+</label>
+
+<select
+id="compoundingFrequency"
+class="form-control">
+
+<option value="1">
+
+Annually
+
+</option>
+
+<option value="2">
+
+Semi-annually
+
+</option>
+
+<option value="4">
+
+Quarterly
+
+</option>
+
+<option value="12"
+        selected>
+
+Monthly
+
+</option>
+
+<option value="365">
+
+Daily
+
+</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label for="monthlyContribution">
+
+Regular Monthly Contribution (₹)
+
+</label>
+
+<input
+type="range"
+id="monthlyContributionRange"
+min="0"
+max="200000"
+step="500"
+value="0">
+
+<input
+type="number"
+id="monthlyContribution"
+class="form-control"
+value="0"
+min="0">
+
+</div>
+
+<button
+id="calculateBtn"
+class="calculate-btn">
+
+Calculate Compound Interest
+
+</button>
+
+<!-- ==========================================
+     COMPOUND INTEREST RESULTS
+========================================== -->
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card highlight">
+
+<h3>Future Value</h3>
+
+<div
+id="futureValue"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Interest</h3>
+
+<div
+id="totalInterest"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Contributions</h3>
+
+<div
+id="totalContributions"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Invested</h3>
+
+<div
+id="totalInvested"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     COMPOUND INTEREST SUMMARY
+========================================== -->
+
+<section class="loan-summary">
+
+<div class="container">
+
+<h2>Compound Interest Summary</h2>
+
+<p id="compoundIntro">
+
+This calculator estimates how an initial investment and optional recurring contributions may grow when interest is compounded over time.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     GROWTH CHART
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Investment Growth Over Time</h2>
+
+<p>
+
+See how your estimated investment value changes as compound interest and regular contributions accumulate.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="compoundGrowthChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     INVESTMENT DETAILS
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Investment Details</h2>
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Initial Investment</h3>
+
+<div
+id="principalDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Annual Rate</h3>
+
+<div
+id="rateDisplay"
+class="result-value">
+
+0%
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Investment Period</h3>
+
+<div
+id="timeDisplay"
+class="result-value">
+
+0 Years
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Compounding</h3>
+
+<div
+id="frequencyDisplay"
+class="result-value">
+
+Monthly
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Estimated Interest</h3>
+
+<div
+id="interestDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Future Value</h3>
+
+<div
+id="futureValueDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CONTRIBUTION BREAKDOWN
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Investment Breakdown</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<h3>Initial Principal</h3>
+
+<p id="initialPrincipalText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Recurring Contributions</h3>
+
+<p id="recurringContributionText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Total Invested</h3>
+
+<p id="investedAmountText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Compound Growth</h3>
+
+<p id="compoundGrowthText">
+
+₹0
+
+</p>
+
+</div>
+
+</div>
+
+<div
+id="compoundStatus"
+class="eligibility-status">
+
+Enter your investment details to calculate compound growth.
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     YEARLY PROJECTION
+========================================== -->
+
+<section class="amortization-table-section">
+
+<div class="container">
+
+<h2>Year-by-Year Growth Projection</h2>
+
+<p>
+
+The table provides an estimated annual snapshot of your investment value, contributions and accumulated growth.
+
+</p>
+
+<div class="table-responsive">
+
+<table id="compoundTable">
+
+<thead>
+
+<tr>
+
+<th>Year</th>
+
+<th>Starting Balance</th>
+
+<th>Contributions</th>
+
+<th>Interest Earned</th>
+
+<th>Ending Balance</th>
+
+</tr>
+
+</thead>
+
+<tbody id="compoundTableBody">
+
+<tr>
+
+<td colspan="5">
+
+Calculate your investment to generate the projection.
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     EXPORT REPORT
+========================================== -->
+
+<section class="export-section">
+
+<div class="container">
+
+<h2>Export Investment Projection</h2>
+
+<div class="button-group">
+
+<button
+id="downloadPdf"
+type="button"
+class="btn">
+
+Download PDF
+
+</button>
+
+<button
+id="downloadCsv"
+type="button"
+class="btn">
+
+Export CSV
+
+</button>
+
+<button
+id="printReport"
+type="button"
+class="btn">
+
+Print Report
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     COMPOUNDING EXPLANATION
+========================================== -->
+
+<section class="about-loan">
+
+<div class="container">
+
+<h2>Understanding Compound Interest</h2>
+
+<p>
+
+Compound interest allows previously accumulated interest to become part of the balance used for subsequent interest calculations. Over longer periods, this can create a significant difference compared with simple interest.
+
+</p>
+
+<p>
+
+The effect of compounding depends on the interest rate, time period, compounding frequency and amount invested. Regular contributions can further increase the eventual value because each contribution has additional time to potentially earn returns.
+
+</p>
+
+<p>
+
+The calculator provides a mathematical projection based on the assumptions you enter. It does not predict actual investment performance.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     HOW COMPOUND INTEREST WORKS
+========================================== -->
+
+<section class="how-to-use">
+
+<div class="container">
+
+<h2>How Compound Interest Is Calculated</h2>
+
+<p>
+
+Compound interest calculates growth on both the original principal and previously accumulated interest. This means the balance can grow at an increasing rate when the underlying rate remains constant.
+
+</p>
+
+<p>
+
+The standard compound-interest formula for a lump-sum investment is A = P × (1 + r/n)^(nt), where P is the initial principal, r is the annual rate as a decimal, n is the number of compounding periods per year and t is the number of years.
+
+</p>
+
+<p>
+
+More frequent compounding can produce a different result from annual compounding when the nominal annual interest rate and other assumptions remain the same.
+
+</p>
+
+<p>
+
+When regular contributions are included, each contribution is modeled according to its contribution timing and the remaining time available for compounding.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     BENEFITS
+========================================== -->
+
+<section class="benefits-section">
+
+<div class="container">
+
+<h2>Why Use Our Compound Interest Calculator?</h2>
+
+<ul id="benefitsList">
+
+<li>✔ Estimate the future value of an initial investment.</li>
+
+<li>✔ Calculate estimated compound interest over time.</li>
+
+<li>✔ Compare different annual interest rates.</li>
+
+<li>✔ Compare different compounding frequencies.</li>
+
+<li>✔ Include optional regular monthly contributions.</li>
+
+<li>✔ View an estimated year-by-year growth projection.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     INVESTMENT TIPS
+========================================== -->
+
+<section class="tips-section">
+
+<div class="container">
+
+<h2>Tips for Understanding Compound Growth</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<div class="feature-icon">⏳</div>
+
+<h3>Give Compounding Time</h3>
+
+<p>
+
+Longer investment periods can give accumulated returns more time to generate additional growth.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">💰</div>
+
+<h3>Invest Regularly</h3>
+
+<p>
+
+Consistent contributions can increase the amount of capital available to compound over time.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📈</div>
+
+<h3>Compare Rates Carefully</h3>
+
+<p>
+
+Small differences in assumed annual returns can have a large mathematical effect over long periods.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">🔎</div>
+
+<h3>Consider Real-World Costs</h3>
+
+<p>
+
+Fees, taxes, inflation and investment risk can materially affect actual results and should be considered separately.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+
+<section class="faq">
+
+<div class="container">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>What is compound interest?</h3>
+
+<p>
+
+Compound interest is interest calculated on the original principal plus interest that has accumulated from previous periods.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>What is the compound interest formula?</h3>
+
+<p>
+
+For a lump-sum investment, the standard formula is A = P × (1 + r/n)^(nt), where A is future value, P is principal, r is the annual rate, n is compounding frequency and t is time.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>What is the difference between simple and compound interest?</h3>
+
+<p>
+
+Simple interest is calculated only on the original principal, while compound interest also takes previously accumulated interest into account.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does more frequent compounding always mean higher returns?</h3>
+
+<p>
+
+Under the mathematical assumptions of the same nominal rate and no other changes, more frequent compounding can produce a higher effective return. Actual financial products can have different rate and fee structures.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Can I add monthly contributions?</h3>
+
+<p>
+
+Yes. The calculator includes an optional regular monthly contribution so you can model a recurring-investment scenario alongside the initial principal.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does this calculator account for inflation?</h3>
+
+<p>
+
+No. The displayed result is a nominal future value based on the assumed return. Inflation can reduce the future purchasing power of that amount.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Are the investment returns guaranteed?</h3>
+
+<p>
+
+No. The calculator produces a mathematical projection based on the assumed rate. Actual investment performance may be higher or lower and can include losses.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     RELATED CALCULATORS
+========================================== -->
+
+<section class="related-tools">
+
+<div class="container">
+
+<h2>Related Calculators</h2>
+
+<div class="related-grid">
+
+<a href="simple-interest-calculator.html">
+
+Simple Interest Calculator
+
+</a>
+
+<a href="investment-calculator.html">
+
+Investment Calculator
+
+</a>
+
+<a href="sip-calculator.html">
+
+SIP Calculator
+
+</a>
+
+<a href="emi-calculator.html">
+
+EMI Calculator
+
+</a>
+
+<a href="loan-amortization-calculator.html">
+
+Loan Amortization Calculator
+
+</a>
+
+<a href="retirement-calculator.html">
+
+Retirement Calculator
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     DISCLAIMER
+========================================== -->
+
+<section class="disclaimer">
+
+<div class="container">
+
+<h2>Disclaimer</h2>
+
+<p>
+
+This Compound Interest Calculator provides mathematical estimates for informational and educational purposes only. It does not predict or guarantee investment returns. Actual results can differ because of market performance, changing interest rates, fees, taxes, contribution timing, inflation, withdrawals, compounding conventions and other factors. Investment products can involve risk, including possible loss of principal. The calculator does not constitute financial or investment advice. Consider your individual circumstances and consult an appropriately qualified professional when necessary.
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-column">
+
+<h3>Simp Money</h3>
+
+<p>
+
+Simple Money. Smarter Decisions.<br>
+Free financial calculators for loans, investments, taxes and savings.
+
+</p>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="calculators.html">All Calculators</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="about.html">About Us</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Popular Calculators</h3>
+
+<ul>
+
+<li><a href="simple-interest-calculator.html">Simple Interest Calculator</a></li>
+
+<li><a href="investment-calculator.html">Investment Calculator</a></li>
+
+<li><a href="sip-calculator.html">SIP Calculator</a></li>
+
+<li><a href="retirement-calculator.html">Retirement Calculator</a></li>
+
+<li><a href="emi-calculator.html">EMI Calculator</a></li>
+
+<li><a href="loan-amortization-calculator.html">Loan Amortization Calculator</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Legal</h3>
+
+<ul>
+
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+<li><a href="terms.html">Terms &amp; Conditions</a></li>
+
+<li><a href="disclaimer.html">Disclaimer</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="currentYear"></span> Simp Money. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ==========================================
+     DYNAMIC JSON-LD
+========================================== -->
+
+<script
+id="dynamicSchema"
+type="application/ld+json">
+{}
+</script>
+
+<!-- ==========================================
+     CHART.JS
+========================================== -->
+
+<!-- ==========================================
+     JAVASCRIPT FILES
+========================================== -->
+
+<!-- ==========================================
+     CURRENT YEAR
+========================================== -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/calculator-core.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+const year = document.getElementById("currentYear");
+
+if (year) {
+
+year.textContent = new Date().getFullYear();
+
+}
+
+});
+
+</script>
+
+<!-- ==========================================
+     PAGE SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Compound Interest Calculator",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Web",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/compound-interest-calculator.html",
+  "description":"Free Compound Interest Calculator for estimating future value, compound interest and investment growth."
+}
+</script>
+
+</body>
+</html>

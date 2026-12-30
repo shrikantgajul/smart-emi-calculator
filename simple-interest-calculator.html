@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ==========================================
+     BASIC META
+========================================== -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible"
+      content="IE=edge">
+
+<!-- ==========================================
+     SEO
+========================================== -->
+
+<title>Simple Interest Calculator | Simp Money</title>
+
+<meta name="description"
+      content="Free Simple Interest Calculator to calculate simple interest, total interest earned and final amount from principal, interest rate and time.">
+
+<meta name="keywords"
+      content="Simple Interest Calculator, Simple Interest Formula, Interest Calculator, Simple Interest Calculation, Simple Interest on Loan">
+
+<meta name="robots"
+      content="index,follow">
+
+<meta name="author"
+      content="Simp Money">
+
+<link rel="canonical"
+      href="https://YOURDOMAIN.com/simple-interest-calculator.html">
+
+<!-- ==========================================
+     OPEN GRAPH
+========================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:site_name"
+      content="Simp Money">
+
+<meta property="og:title"
+      content="Simple Interest Calculator | Simp Money">
+
+<meta property="og:description"
+      content="Calculate simple interest and the final amount using principal, annual interest rate and time.">
+
+<meta property="og:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<meta property="og:url"
+      content="https://YOURDOMAIN.com/simple-interest-calculator.html">
+
+<!-- ==========================================
+     TWITTER
+========================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="Simple Interest Calculator | Simp Money">
+
+<meta name="twitter:description"
+      content="Calculate simple interest and total amount online with our free Simple Interest Calculator.">
+
+<meta name="twitter:image"
+      content="https://YOURDOMAIN.com/images/og-image.jpg">
+
+<!-- ==========================================
+     FAVICON
+========================================== -->
+
+<link rel="icon"
+      type="image/x-icon"
+      href="favicon.ico">
+
+<!-- ==========================================
+     CSS
+========================================== -->
+
+<link rel="stylesheet"
+      href="css/style.css">
+
+<!-- ==========================================
+     BASIC SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Simple Interest Calculator",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Web",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/simple-interest-calculator.html",
+  "description":"Free calculator for calculating simple interest and final amount from principal, interest rate and time."
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- ==========================================
+     ACCESSIBILITY
+========================================== -->
+
+<a href="#main-content"
+   class="skip-link">
+
+Skip to main content
+
+</a>
+
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header class="site-header">
+
+<div class="container nav-container">
+
+<a href="index.html" class="logo" aria-label="Simp Money home">
+            <img src="images/logo-transparent.png" alt="Simp Money — Simple Money. Smarter Decisions." class="logo-image" width="184" height="50">
+        </a>
+
+<button id="menuToggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation">
+
+☰
+
+</button>
+
+<nav class="main-nav">
+
+<a href="index.html">
+Home
+</a>
+
+<a href="calculators.html">
+All Calculators
+</a>
+
+<a href="blog.html">
+Blog
+</a>
+
+<a href="about.html">
+About
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+</nav>
+
+
+<div class="header-tools">
+    <select id="currencySelector" aria-label="Currency">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="CAD">🇨🇦 CAD</option>
+        <option value="AUD">🇦🇺 AUD</option>
+        <option value="NZD">🇳🇿 NZD</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="CNY">🇨🇳 CNY</option>
+        <option value="HKD">🇭🇰 HKD</option>
+        <option value="SGD">🇸🇬 SGD</option>
+        <option value="AED">🇦🇪 AED</option>
+        <option value="SAR">🇸🇦 SAR</option>
+        <option value="ZAR">🇿🇦 ZAR</option>
+        <option value="CHF">🇨🇭 CHF</option>
+        <option value="SEK">🇸🇪 SEK</option>
+        <option value="NOK">🇳🇴 NOK</option>
+        <option value="DKK">🇩🇰 DKK</option>
+        <option value="PLN">🇵🇱 PLN</option>
+        <option value="CZK">🇨🇿 CZK</option>
+        <option value="TRY">🇹🇷 TRY</option>
+        <option value="BRL">🇧🇷 BRL</option>
+        <option value="MXN">🇲🇽 MXN</option>
+        <option value="ARS">🇦🇷 ARS</option>
+        <option value="CLP">🇨🇱 CLP</option>
+        <option value="COP">🇨🇴 COP</option>
+        <option value="PEN">🇵🇪 PEN</option>
+        <option value="UYU">🇺🇾 UYU</option>
+        <option value="QAR">🇶🇦 QAR</option>
+        <option value="KWD">🇰🇼 KWD</option>
+        <option value="BHD">🇧🇭 BHD</option>
+        <option value="OMR">🇴🇲 OMR</option>
+        <option value="JOD">🇯🇴 JOD</option>
+        <option value="EGP">🇪🇬 EGP</option>
+        <option value="NGN">🇳🇬 NGN</option>
+        <option value="KES">🇰🇪 KES</option>
+        <option value="GHS">🇬🇭 GHS</option>
+        <option value="MAD">🇲🇦 MAD</option>
+        <option value="THB">🇹🇭 THB</option>
+        <option value="MYR">🇲🇾 MYR</option>
+        <option value="IDR">🇮🇩 IDR</option>
+        <option value="PHP">🇵🇭 PHP</option>
+        <option value="KRW">🇰🇷 KRW</option>
+        <option value="VND">🇻🇳 VND</option>
+        <option value="TWD">🇹🇼 TWD</option>
+        <option value="PKR">🇵🇰 PKR</option>
+        <option value="BDT">🇧🇩 BDT</option>
+        <option value="LKR">🇱🇰 LKR</option>
+    </select>
+    <select id="languageSelector" aria-label="Language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="zh-TW">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="th">ไทย</option>
+        <option value="pl">Polski</option>
+        <option value="uk">Українська</option>
+        <option value="ro">Română</option>
+        <option value="sv">Svenska</option>
+        <option value="da">Dansk</option>
+        <option value="no">Norsk</option>
+        <option value="fi">Suomi</option>
+        <option value="cs">Čeština</option>
+        <option value="el">Ελληνικά</option>
+        <option value="he">עברית</option>
+        <option value="fa">فارسی</option>
+        <option value="ur">اردو</option>
+        <option value="ms">Bahasa Melayu</option>
+        <option value="fil">Filipino</option>
+    </select>
+</div>
+
+
+</div>
+
+</header>
+
+<!-- ==========================================
+     BREADCRUMB
+========================================== -->
+
+<nav class="breadcrumb"
+     aria-label="Breadcrumb">
+
+<div class="container">
+
+<ol>
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li aria-current="page">
+
+Simple Interest Calculator
+
+</li>
+
+</ol>
+
+</div>
+
+</nav>
+
+<!-- ==========================================
+     MAIN
+========================================== -->
+
+<main id="main-content">
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div class="hero-content">
+
+<span class="badge">
+
+⭐ Interest Calculator
+
+</span>
+
+<h1>
+
+Simple Interest Calculator
+
+</h1>
+
+<p class="tagline">
+
+Calculate simple interest and your final amount in seconds.
+
+</p>
+
+<p>
+
+Enter the principal amount, annual interest rate and investment or loan period to calculate simple interest and the total amount at the end of the selected period.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#calculator"
+   class="btn btn-primary">
+
+Calculate Interest
+
+</a>
+
+<a href="calculators.html"
+   class="btn btn-outline">
+
+All Calculators
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="images/simple-interest.svg"
+alt="Simple Interest Calculator"
+loading="lazy">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CALCULATOR
+========================================== -->
+
+<section id="calculator"
+         class="calculator-section">
+
+<div class="calculator-card">
+
+<h2>
+
+Simple Interest Calculator
+
+</h2>
+
+<p class="calculator-subtitle">
+
+Enter your principal, interest rate and time period.
+
+</p>
+
+<div class="form-group">
+
+<label for="principal">
+
+Principal Amount (₹)
+
+</label>
+
+<input
+type="range"
+id="principalRange"
+min="1000"
+max="10000000"
+step="1000"
+value="100000">
+
+<input
+type="number"
+id="principal"
+class="form-control"
+value="100000"
+min="1">
+
+</div>
+
+<div class="form-group">
+
+<label for="interestRate">
+
+Annual Interest Rate (%)
+
+</label>
+
+<input
+type="range"
+id="interestRateRange"
+min="0.1"
+max="50"
+step="0.1"
+value="8">
+
+<input
+type="number"
+id="interestRate"
+class="form-control"
+value="8"
+min="0"
+step="0.1">
+
+</div>
+
+<div class="form-group">
+
+<label for="timePeriod">
+
+Time Period
+
+</label>
+
+<input
+type="range"
+id="timePeriodRange"
+min="1"
+max="50"
+step="1"
+value="5">
+
+<input
+type="number"
+id="timePeriod"
+class="form-control"
+value="5"
+min="0.01">
+
+</div>
+
+<div class="form-group">
+
+<label for="timeUnit">
+
+Time Unit
+
+</label>
+
+<select
+id="timeUnit"
+class="form-control">
+
+<option value="years"
+        selected>
+
+Years
+
+</option>
+
+<option value="months">
+
+Months
+
+</option>
+
+</select>
+
+</div>
+
+<button
+id="calculateBtn"
+class="calculate-btn">
+
+Calculate Simple Interest
+
+</button>
+
+<!-- ==========================================
+     INTEREST RESULTS
+========================================== -->
+
+<section class="results-section">
+
+<div class="results-grid">
+
+<div class="result-card highlight">
+
+<h3>Simple Interest</h3>
+
+<div
+id="simpleInterest"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Principal</h3>
+
+<div
+id="principalResult"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Total Amount</h3>
+
+<div
+id="totalAmount"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Interest Rate</h3>
+
+<div
+id="rateResult"
+class="result-value">
+
+0%
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     INTEREST SUMMARY
+========================================== -->
+
+<section class="loan-summary">
+
+<div class="container">
+
+<h2>Simple Interest Summary</h2>
+
+<p id="interestIntro">
+
+This calculator estimates simple interest from the original principal, annual interest rate and selected time period. It also shows the final amount after adding the calculated interest to the principal.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     PRINCIPAL VS INTEREST CHART
+========================================== -->
+
+<section class="chart-section">
+
+<div class="container">
+
+<h2>Principal &amp; Interest Breakdown</h2>
+
+<p>
+
+The chart shows how much of the final amount comes from the original principal and how much comes from simple interest.
+
+</p>
+
+<div class="chart-container">
+
+<canvas id="interestChart"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     CALCULATION DETAILS
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Calculation Details</h2>
+
+<div class="results-grid">
+
+<div class="result-card">
+
+<h3>Principal</h3>
+
+<div
+id="principalDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Annual Rate</h3>
+
+<div
+id="rateDisplay"
+class="result-value">
+
+0%
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Time Period</h3>
+
+<div
+id="timeDisplay"
+class="result-value">
+
+0 Years
+
+</div>
+
+</div>
+
+<div class="result-card highlight">
+
+<h3>Simple Interest</h3>
+
+<div
+id="interestDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Final Amount</h3>
+
+<div
+id="amountDisplay"
+class="result-value">
+
+₹0
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>Interest as % of Principal</h3>
+
+<div
+id="interestPercentage"
+class="result-value">
+
+0%
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FORMULA BREAKDOWN
+========================================== -->
+
+<section class="formula-section">
+
+<div class="container">
+
+<h2>Simple Interest Formula</h2>
+
+<div class="formula-card">
+
+<div class="formula">
+
+SI = (P × R × T) ÷ 100
+
+</div>
+
+<p>
+
+Where <strong>P</strong> is the principal, <strong>R</strong> is the annual interest rate and <strong>T</strong> is the time in years.
+
+</p>
+
+<div class="formula">
+
+A = P + SI
+
+</div>
+
+<p>
+
+The final amount is the original principal plus the calculated simple interest.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     YEARLY INTEREST VIEW
+========================================== -->
+
+<section class="results-section">
+
+<div class="container">
+
+<h2>Interest Over Time</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<h3>Starting Principal</h3>
+
+<p id="startingPrincipalText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Annual Interest</h3>
+
+<p id="annualInterestText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Total Interest</h3>
+
+<p id="totalInterestText">
+
+₹0
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<h3>Final Amount</h3>
+
+<p id="finalAmountText">
+
+₹0
+
+</p>
+
+</div>
+
+</div>
+
+<div
+id="interestStatus"
+class="eligibility-status">
+
+Enter your values to calculate simple interest.
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     EXPORT REPORT
+========================================== -->
+
+<section class="export-section">
+
+<div class="container">
+
+<h2>Export Interest Calculation</h2>
+
+<div class="button-group">
+
+<button
+id="downloadPdf"
+type="button"
+class="btn">
+
+Download PDF
+
+</button>
+
+<button
+id="downloadCsv"
+type="button"
+class="btn">
+
+Export CSV
+
+</button>
+
+<button
+id="printReport"
+type="button"
+class="btn">
+
+Print Report
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     SIMPLE INTEREST EXPLANATION
+========================================== -->
+
+<section class="about-loan">
+
+<div class="container">
+
+<h2>Understanding Simple Interest</h2>
+
+<p>
+
+Simple interest is calculated only on the original principal amount. Unlike compound interest, previously earned or charged interest is not added to the principal for calculating subsequent interest.
+
+</p>
+
+<p>
+
+Because the interest rate and principal remain constant in the basic simple-interest model, the amount of interest earned or charged per year remains constant.
+
+</p>
+
+<p>
+
+Simple interest can be useful for understanding certain short-term loans, deposits and basic financial calculations. However, many real-world financial products use compound interest, reducing-balance calculations or other methods instead.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     HOW SIMPLE INTEREST WORKS
+========================================== -->
+
+<section class="how-to-use">
+
+<div class="container">
+
+<h2>How Simple Interest Is Calculated</h2>
+
+<p>
+
+Simple interest is calculated from three main inputs: the original principal, the annual interest rate and the length of time.
+
+</p>
+
+<p>
+
+The standard formula is SI = P × R × T ÷ 100. Because the calculation uses the original principal throughout the period, the interest amount grows linearly with time when the rate remains unchanged.
+
+</p>
+
+<p>
+
+For example, if ₹1,00,000 is invested at 8% simple interest for 5 years, the estimated interest is ₹40,000 and the final amount is ₹1,40,000.
+
+</p>
+
+<p>
+
+This example assumes a constant rate and no additional deposits, withdrawals, fees or compounding.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     BENEFITS
+========================================== -->
+
+<section class="benefits-section">
+
+<div class="container">
+
+<h2>Why Use Our Simple Interest Calculator?</h2>
+
+<ul id="benefitsList">
+
+<li>✔ Calculate simple interest instantly.</li>
+
+<li>✔ Calculate the final amount after interest.</li>
+
+<li>✔ Convert monthly periods into years automatically.</li>
+
+<li>✔ See the principal and interest separately.</li>
+
+<li>✔ Understand how rate and time affect interest.</li>
+
+<li>✔ Use the result for basic financial planning and comparisons.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     PRACTICAL USES
+========================================== -->
+
+<section class="tips-section">
+
+<div class="container">
+
+<h2>Common Uses of Simple Interest</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<div class="feature-icon">💰</div>
+
+<h3>Short-Term Borrowing</h3>
+
+<p>
+
+Simple interest can be used to estimate interest on certain short-term borrowing arrangements where interest is based directly on the original principal.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">🏦</div>
+
+<h3>Basic Investment Estimates</h3>
+
+<p>
+
+You can use simple interest to understand the potential return from a fixed principal when interest is not compounded.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📚</div>
+
+<h3>Learning Interest Calculations</h3>
+
+<p>
+
+The simple-interest formula provides an easy way to understand the relationship between principal, rate, time and interest.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">📊</div>
+
+<h3>Financial Comparisons</h3>
+
+<p>
+
+Use different rates or time periods to compare how changes in assumptions affect the estimated interest and final amount.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+
+<section class="faq">
+
+<div class="container">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>What is simple interest?</h3>
+
+<p>
+
+Simple interest is interest calculated only on the original principal amount. It does not add previously accumulated interest to the principal for future interest calculations.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>What is the simple interest formula?</h3>
+
+<p>
+
+The standard formula is SI = P × R × T ÷ 100, where P is principal, R is the annual interest rate in percent and T is time in years.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>What is the difference between simple and compound interest?</h3>
+
+<p>
+
+Simple interest is calculated on the original principal, while compound interest calculates subsequent interest on principal plus previously accumulated interest.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Can I calculate simple interest for months?</h3>
+
+<p>
+
+Yes. This calculator converts the selected number of months into years before applying the simple-interest formula.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does simple interest grow every year?</h3>
+
+<p>
+
+Under a constant principal and interest rate, the same amount of interest is added for each year because the calculation remains based on the original principal.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Does this calculator include fees?</h3>
+
+<p>
+
+No. The calculation covers principal, interest rate and time only. Real financial products may include fees, taxes, penalties or other charges.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Can simple interest be used for every loan?</h3>
+
+<p>
+
+No. Many loans and investments use compound interest, reducing-balance methods or other calculation conventions. Always check the terms of the specific financial product.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     RELATED CALCULATORS
+========================================== -->
+
+<section class="related-tools">
+
+<div class="container">
+
+<h2>Related Calculators</h2>
+
+<div class="related-grid">
+
+<a href="compound-interest-calculator.html">
+
+Compound Interest Calculator
+
+</a>
+
+<a href="emi-calculator.html">
+
+EMI Calculator
+
+</a>
+
+<a href="loan-amortization-calculator.html">
+
+Loan Amortization Calculator
+
+</a>
+
+<a href="personal-loan-calculator.html">
+
+Personal Loan Calculator
+
+</a>
+
+<a href="home-loan-calculator.html">
+
+Home Loan Calculator
+
+</a>
+
+<a href="investment-calculator.html">
+
+Investment Calculator
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+     DISCLAIMER
+========================================== -->
+
+<section class="disclaimer">
+
+<div class="container">
+
+<h2>Disclaimer</h2>
+
+<p>
+
+This Simple Interest Calculator provides estimates for informational and educational purposes only. Actual interest earned, charged or payable may differ depending on the terms of the financial product, applicable fees, taxes, payment timing, day-count conventions and other conditions. The calculator assumes a basic simple-interest model and does not constitute financial advice, an investment recommendation or a loan offer. Always verify the applicable calculation method and terms with the relevant financial institution or provider.
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-column">
+
+<h3>Simp Money</h3>
+
+<p>
+
+Simple Money. Smarter Decisions.<br>
+Free financial calculators for loans, investments, taxes and savings.
+
+</p>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="calculators.html">All Calculators</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="about.html">About Us</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Popular Calculators</h3>
+
+<ul>
+
+<li><a href="emi-calculator.html">EMI Calculator</a></li>
+
+<li><a href="loan-amortization-calculator.html">Loan Amortization Calculator</a></li>
+
+<li><a href="compound-interest-calculator.html">Compound Interest Calculator</a></li>
+
+<li><a href="personal-loan-calculator.html">Personal Loan Calculator</a></li>
+
+<li><a href="home-loan-calculator.html">Home Loan Calculator</a></li>
+
+<li><a href="investment-calculator.html">Investment Calculator</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Legal</h3>
+
+<ul>
+
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+<li><a href="terms.html">Terms &amp; Conditions</a></li>
+
+<li><a href="disclaimer.html">Disclaimer</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="currentYear"></span> Simp Money. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ==========================================
+     DYNAMIC JSON-LD
+========================================== -->
+
+<script
+id="dynamicSchema"
+type="application/ld+json">
+{}
+</script>
+
+<!-- ==========================================
+     CHART.JS
+========================================== -->
+
+<!-- ==========================================
+     JAVASCRIPT FILES
+========================================== -->
+
+<!-- ==========================================
+     CURRENT YEAR
+========================================== -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/calculator-core.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+const year = document.getElementById("currentYear");
+
+if (year) {
+
+year.textContent = new Date().getFullYear();
+
+}
+
+});
+
+</script>
+
+<!-- ==========================================
+     PAGE SCHEMA
+========================================== -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Simple Interest Calculator",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Web",
+  "provider":{
+    "@type":"Organization",
+    "name":"Simp Money"
+  },
+  "url":"https://YOURDOMAIN.com/simple-interest-calculator.html",
+  "description":"Free Simple Interest Calculator for calculating simple interest and final amount from principal, rate and time."
+}
+</script>
+
+</body>
+</html>
